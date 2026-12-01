@@ -1,0 +1,7 @@
+{
+  "watchingDetails": "Beobachten {tabTitle}",
+  "watchingRule1Text1": "am {seasonAndEp} - {epTitle}",
+  "browsingDetails": "Stöbern {serviceTitle}",
+  "browsingRule1Text1": "Suche nach {lookingAt}",
+  "browsingRule2Text1": "Auf {lookingAtTitle}"
+}

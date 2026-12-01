@@ -1,0 +1,7 @@
+{
+  "watchingDetails": "{tabTitle}を見ている",
+  "watchingRule1Text1": "{seasonAndEp} - {epTitle}",
+  "browsingDetails": "{serviceTitle}の閲覧",
+  "browsingRule1Text1": "{lookingAt}を探しています",
+  "browsingRule2Text1": "{lookingAtTitle}"
+}

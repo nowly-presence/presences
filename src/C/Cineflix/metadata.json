@@ -1,0 +1,60 @@
+{
+  "name": "Cineflix",
+  "author": {
+    "name": "Ayther-Fox",
+    "discord": "284031359704498177"
+  },
+  "url": [
+    "catflix.mov"
+  ],
+  "color": "#221d51",
+  "category": "streaming",
+  "description": {
+    "en-US": "Shows what you ware watching on catflix",
+    "fr-FR": "Ça montre ce que tu regardais sur Catflix",
+    "es-ES": "Muestra lo que estabas viendo en catflix",
+    "de-DE": "Zeigt, was du auf Catflix schaust",
+    "pt-BR": "Mostra o que você estava assistindo no catflix",
+    "pl-PL": "Pokazuje, co oglądasz na Catflix",
+    "ja-JP": "Catflixで何を見ているかを表示します",
+    "ko-KR": "Catflix에서 무엇을 보고 있는지 보여줍니다",
+    "tr-TR": "Catflix'te ne izlediğinizi gösterir",
+    "ms-MY": "Menunjukkan apa yang anda sedang tonton di Catflix",
+    "el-GR": "Δείχνει τι παρακολουθούσατε στο catflix"
+  },
+  "features": {
+    "en-US": [
+      "Shows the current content"
+    ],
+    "fr-FR": [
+      "Affiche le contenu actuel"
+    ],
+    "es-ES": [
+      "Muestra el contenido actual"
+    ],
+    "de-DE": [
+      "Zeigt den aktuellen Inhalt an"
+    ],
+    "pt-BR": [
+      "Mostra o conteúdo atual"
+    ],
+    "pl-PL": [
+      "Wyświetla bieżącą zawartość"
+    ],
+    "ja-JP": [
+      "現在のコンテンツを表示します"
+    ],
+    "ko-KR": [
+      "현재 콘텐츠를 표시합니다"
+    ],
+    "tr-TR": [
+      "Mevcut içeriği gösterir"
+    ],
+    "ms-MY": [
+      "Memaparkan kandungan semasa"
+    ],
+    "el-GR": [
+      "Εμφανίζει το τρέχον περιεχόμενο"
+    ]
+  }
+}
