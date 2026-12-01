@@ -129,6 +129,11 @@
       "type": "boolean",
       "description": "True when Discord already shows this platform if the user links their account (e.g. Spotify)."
     },
+    "discordAppId": {
+      "type": "string",
+      "description": "Discord application the activity is published under, so it shows at the same time as other activities. Nowly's application is used without it.",
+      "pattern": "^[0-9]{17,20}$"
+    },
     "imageProxy": {
       "type": "object",
       "description": "Declares the external CDN hosts this presence needs to proxy images through (via @nowly/sdk's createCachedImageProxyUrl), when Discord cannot load them directly from the source URL.",
