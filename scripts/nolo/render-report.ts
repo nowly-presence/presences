@@ -62,6 +62,7 @@ const renderPresence = (presence: NoloPresenceReport): string => {
   body += renderValidation("Assets", presence.validations.assets)
   body += renderValidation("Locales", presence.validations.locales)
   body += renderValidation("Aliases", presence.validations.aliases)
+  body += renderValidation("Discord app", presence.validations.discordApp)
   body += "\n### Changed files\n\n"
   body += `${renderFiles(presence)}\n\n---\n\n`
   return body

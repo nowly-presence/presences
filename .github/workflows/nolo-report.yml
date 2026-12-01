@@ -103,6 +103,8 @@ jobs:
             "$NOLO_DIR/pr" "$NOLO_DIR/locales.json"
           pnpm exec tsx scripts/validate-aliases.ts \
             "$NOLO_DIR/pr" "$NOLO_DIR/aliases.json"
+          pnpm exec tsx scripts/validate-discord-apps.ts \
+            "$NOLO_DIR/pr" "$NOLO_DIR/discord-apps.json"
 
       - name: Build professional report data
         run: |
@@ -112,6 +114,7 @@ jobs:
             --assets "$NOLO_DIR/assets.json" \
             --locales "$NOLO_DIR/locales.json" \
             --aliases "$NOLO_DIR/aliases.json" \
+            --discord-apps "$NOLO_DIR/discord-apps.json" \
             --pull-request "$PULL_REQUEST_NUMBER" \
             --head-ref "$HEAD_REF" \
             --head-repository "$HEAD_REPOSITORY" \
@@ -133,5 +136,13 @@ jobs:
           if ! jq -e '.overall == "success"' "$NOLO_DIR/aliases.json" > /dev/null; then
             echo "::error title=Alias conflict::A presence alias is invalid or already used. See the Nolo report comment for details."
             jq '[.results[] | select(.status == "failure") | {path, errors}]' "$NOLO_DIR/aliases.json"
+            exit 1
+          fi
+
+      - name: Fail on Discord application problems
+        run: |
+          if ! jq -e '.overall == "success"' "$NOLO_DIR/discord-apps.json" > /dev/null; then
+            echo "::error title=Discord application::A presence declares a Discord application that is invalid or unknown. See the Nolo report comment for details."
+            jq '[.results[] | select(.status == "failure") | {path, errors}]' "$NOLO_DIR/discord-apps.json"
             exit 1
           fi

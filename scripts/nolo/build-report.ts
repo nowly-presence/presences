@@ -7,6 +7,7 @@ type ValidatorResult = {
   status?: "success" | "failure"
   errors?: string[]
   warnings?: string[]
+  summary?: string
 }
 
 type ValidatorOutput = {
@@ -47,7 +48,7 @@ const validationFrom = (
   const warnings = result.warnings ?? []
   return {
     status: result.status === "failure" ? "failure" : "success",
-    summary: errors.length > 0 ? `${errors.length} issue(s) require attention.` : "No issues found.",
+    summary: errors.length > 0 ? `${errors.length} issue(s) require attention.` : result.summary ?? "No issues found.",
     errors,
     warnings,
   }
@@ -93,6 +94,7 @@ const main = (): void => {
   const assets = readJson<ValidatorOutput>(requiredArg("assets"))
   const locales = readJson<ValidatorOutput>(requiredArg("locales"))
   const aliases = readJson<ValidatorOutput>(requiredArg("aliases"))
+  const discordApps = readJson<ValidatorOutput>(requiredArg("discord-apps"))
   const outputPath = requiredArg("output")
   const pullRequest = Number(requiredArg("pull-request"))
   const headRef = requiredArg("head-ref")
@@ -118,6 +120,7 @@ const main = (): void => {
         assets: validationFrom(assets, presence.id, removed, "Assets"),
         locales: validationFrom(locales, presence.id, removed, "Locales"),
         aliases: validationFrom(aliases, presence.id, removed, "Aliases"),
+        discordApp: validationFrom(discordApps, presence.id, removed, "Discord app"),
       },
     }
   })

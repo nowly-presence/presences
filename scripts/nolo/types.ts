@@ -44,6 +44,7 @@ export type NoloPresenceReport = ChangedPresence & {
     assets: NoloValidation
     locales: NoloValidation
     aliases: NoloValidation
+    discordApp: NoloValidation
   }
 }
 
