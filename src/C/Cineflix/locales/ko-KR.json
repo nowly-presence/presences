@@ -1,0 +1,7 @@
+{
+  "watchingDetails": "지켜보 {tabTitle}",
+  "watchingRule1Text1": "{seasonAndEp} - {epTitle}",
+  "browsingDetails": "{serviceTitle} 탐색",
+  "browsingRule1Text1": "{lookingAt} 찾고 있어요",
+  "browsingRule2Text1": "{lookingAtTitle}"
+}

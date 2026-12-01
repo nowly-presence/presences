@@ -1,0 +1,7 @@
+{
+  "watchingDetails": "İzliyor {tabTitle}",
+  "watchingRule1Text1": "{seasonAndEp} - {epTitle}",
+  "browsingDetails": "Göz {serviceTitle}",
+  "browsingRule1Text1": "Bir {lookingAt} arıyorum",
+  "browsingRule2Text1": "On {lookingAtTitle}"
+}

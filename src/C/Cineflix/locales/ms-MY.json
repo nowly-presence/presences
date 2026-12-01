@@ -1,0 +1,7 @@
+{
+  "watchingDetails": "Menonton {tabTitle}",
+  "watchingRule1Text1": "pada {seasonAndEp} - {epTitle}",
+  "browsingDetails": "Melayari {serviceTitle}",
+  "browsingRule1Text1": "Mencari {lookingAt}",
+  "browsingRule2Text1": "Pada {lookingAtTitle}"
+}

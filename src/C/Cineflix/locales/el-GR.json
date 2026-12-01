@@ -1,0 +1,7 @@
+{
+  "watchingDetails": "Παρακολουθώντας {tabTitle}",
+  "watchingRule1Text1": "στο {seasonAndEp} - {epTitle}",
+  "browsingDetails": "Περιήγηση {serviceTitle}",
+  "browsingRule1Text1": "Ψάχνετε για {lookingAt}",
+  "browsingRule2Text1": "Στο {lookingAtTitle}"
+}
