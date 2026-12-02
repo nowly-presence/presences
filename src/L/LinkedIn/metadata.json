@@ -5,6 +5,7 @@
   "regExp": "^https?://(www\\.)?linkedin\\.com/",
   "color": "#0A66C2",
   "category": "other",
+  "discordAppId": "1577699539173777508",
   "description": {
     "en-US": "Show what you're doing on LinkedIn.",
     "fr-FR": "Affichez ce que vous faites sur LinkedIn.",

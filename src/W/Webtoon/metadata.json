@@ -8,6 +8,7 @@
   "regExp": "^https?://(www\\.)?webtoons\\.com/",
   "color": "#00DC64",
   "category": "other",
+  "discordAppId": "1577714446774702100",
   "description": {
     "en-US": "Show the WEBTOON series or episode you're browsing.",
     "fr-FR": "Affichez la série ou l'épisode WEBTOON que vous consultez.",

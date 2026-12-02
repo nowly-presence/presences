@@ -8,6 +8,7 @@
   "regExp": "^https?://(github\\.com|gist\\.github\\.com|github\\.blog|githubnext\\.com|githubuniverse\\.com)/",
   "color": "#0FBF3E",
   "category": "tools",
+  "discordAppId": "1577695513392844840",
   "imageProxy": {
     "hostSuffixes": ["github.com", "github.blog", "githubassets.com", "githubusercontent.com", "githubnext.com", "githubuniverse.com"],
     "headers": { "User-Agent": "Nowly/1.0" }

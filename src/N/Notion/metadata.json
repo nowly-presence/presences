@@ -5,6 +5,7 @@
   "regExp": "^https?://(www\\.)?notion\\.(so|com)/",
   "color": "#000000",
   "category": "tools",
+  "discordAppId": "1577700046219116785",
   "description": {
     "en-US": "Show the page you're working on in Notion.",
     "fr-FR": "Affichez la page sur laquelle vous travaillez dans Notion.",

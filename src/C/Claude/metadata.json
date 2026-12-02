@@ -5,6 +5,7 @@
   "regExp": "^https?://claude\\.ai/",
   "color": "#D97757",
   "category": "ai",
+  "discordAppId": "1577676772961685504",
   "description": {
     "en-US": "Show when you're chatting with Claude.",
     "fr-FR": "Affichez lorsque vous discutez avec Claude.",

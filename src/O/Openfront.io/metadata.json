@@ -13,6 +13,7 @@
   "regExp": "^https?://(?:[a-z0-9-]+\\.)?openfront\\.io/",
   "color": "#2FAFF0",
   "category": "gaming",
+  "discordAppId": "1577700241422033058",
   "description": {
     "en-US": "Show your Openfront.io games on Discord: lobbies, solo, replays, live stats and a spectate button for friends.",
     "fr-FR": "Affichez vos parties Openfront.io sur Discord : lobbies, solo, replays, stats en direct et bouton spectateur pour vos amis.",

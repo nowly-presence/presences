@@ -5,6 +5,7 @@
   "regExp": "^https?://(www\\.)?figma\\.com/",
   "color": "#0ACF83",
   "category": "tools",
+  "discordAppId": "1577684309677187182",
   "description": {
     "en-US": "Show what you're designing, whiteboarding, or building in Figma.",
     "fr-FR": "Affichez ce que vous concevez, travaillez au tableau ou construisez dans Figma.",

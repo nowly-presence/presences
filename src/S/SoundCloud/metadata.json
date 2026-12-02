@@ -12,6 +12,7 @@
   "regExp": "^https?://((www|m)\\.)?soundcloud\\.com/",
   "color": "#FF5500",
   "category": "music",
+  "discordAppId": "1577701991722000445",
   "description": {
     "en-US": "Show the track you're listening to on SoundCloud.",
     "fr-FR": "Affichez le titre que vous écoutez sur SoundCloud.",

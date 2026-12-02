@@ -11,6 +11,7 @@
   "regExp": "^https?://(www\\.)?deezer\\.com/",
   "color": "#A238FF",
   "category": "music",
+  "discordAppId": "1577677705778823219",
   "description": {
     "en-US": "Show the track you're listening to on Deezer.",
     "fr-FR": "Affichez le titre que vous écoutez sur Deezer.",

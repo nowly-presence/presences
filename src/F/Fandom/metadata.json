@@ -8,6 +8,7 @@
   "regExp": "^https?://([a-z0-9-]+\\.)?(fandom|tvguide)\\.com/",
   "color": "#F4F4F4",
   "category": "learning",
+  "discordAppId": "1577684428312944794",
   "description": {
     "en-US": "Show the Fandom wiki or article you're reading.",
     "fr-FR": "Affichez le wiki ou l'article Fandom que vous consultez.",

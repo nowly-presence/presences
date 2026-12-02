@@ -5,6 +5,7 @@
   "regExp": "^https?://(chatgpt\\.com|chat\\.openai\\.com)/",
   "color": "#FFFFFF",
   "category": "ai",
+  "discordAppId": "1577675407799619585",
   "description": {
     "en-US": "Show when you're chatting with ChatGPT.",
     "fr-FR": "Affichez lorsque vous discutez avec ChatGPT.",

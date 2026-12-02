@@ -12,6 +12,7 @@
   "regExp": "^https?://(?:www\\.)?naka\\.cx/",
   "color": "#c8a468",
   "category": "streaming",
+  "discordAppId": "1577699883727589566",
   "description": {
     "en-US": "Show what you watch on Naka, a private streaming site with restricted access.",
     "fr-FR": "Affichez vos visionnages sur Naka, un site privé à accès restreint.",

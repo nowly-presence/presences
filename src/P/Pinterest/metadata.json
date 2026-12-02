@@ -51,6 +51,7 @@
   "regExp": "^https?://([a-z0-9-]+\\.)?pinterest\\.[a-z.]+/",
   "color": "#CB1F27",
   "category": "social",
+  "discordAppId": "1577700913685069966",
   "description": {
     "en-US": "Show the Pinterest pin, profile, or ideas you're browsing.",
     "fr-FR": "Affichez l'épingle, le profil ou les idées Pinterest que vous consultez.",

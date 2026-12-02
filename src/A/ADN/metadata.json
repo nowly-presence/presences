@@ -15,6 +15,7 @@
   "regExp": "^https?://(www\\.)?anim(e|ation)digitalnetwork\\.(fr|com)/",
   "color": "#0098FF",
   "category": "streaming",
+  "discordAppId": "1577665461661737102",
   "description": {
     "en-US": "Show the anime you're watching on ADN.",
     "fr-FR": "Affichez l'animé que vous regardez sur ADN.",

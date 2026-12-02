@@ -8,6 +8,7 @@
   "regExp": "^https?://gemini\\.google\\.com/",
   "color": "#3689FF",
   "category": "ai",
+  "discordAppId": "1577694802655318138",
   "description": {
     "en-US": "Show when you're chatting with Gemini.",
     "fr-FR": "Affichez lorsque vous discutez avec Gemini.",

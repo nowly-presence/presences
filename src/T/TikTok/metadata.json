@@ -11,6 +11,7 @@
   "regExp": "^https?://(www\\.)?tiktok\\.com/",
   "color": "#25F4EE",
   "category": "video",
+  "discordAppId": "1577664031832145970",
   "imageProxy": {
     "hostSuffixes": [
       "tiktokcdn.com",

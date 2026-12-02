@@ -12,6 +12,7 @@
   "world": "main",
   "color": "#E50914",
   "category": "streaming",
+  "discordAppId": "1577663834288816228",
   "imageProxy": {
     "hostSuffixes": [
       "netflix.com",

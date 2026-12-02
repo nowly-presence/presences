@@ -10,6 +10,7 @@
   "regExp": "^https?://play\\.hbomax\\.com/",
   "color": "#0014A4",
   "category": "streaming",
+  "discordAppId": "1577695898832478238",
   "description": {
     "en-US": "Show what you're watching on HBO Max.",
     "fr-FR": "Affichez ce que vous regardez sur HBO Max.",

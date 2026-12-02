@@ -11,6 +11,7 @@
   "regExp": "^https?://(www\\.)?crunchyroll\\.com/",
   "color": "#F47521",
   "category": "streaming",
+  "discordAppId": "1577677096157978776",
   "discordNative": true,
   "description": {
     "en-US": "Show the anime you're watching on Crunchyroll.",

@@ -5,6 +5,7 @@
   "regExp": "^https?://chat\\.deepseek\\.com/",
   "color": "#4D6BFE",
   "category": "ai",
+  "discordAppId": "1577677502728372275",
   "description": {
     "en-US": "Show when you're chatting with DeepSeek.",
     "fr-FR": "Affichez lorsque vous discutez avec DeepSeek.",

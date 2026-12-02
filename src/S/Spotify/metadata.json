@@ -10,6 +10,7 @@
   "regExp": "^https?://open\\.spotify\\.com/",
   "color": "#1ED760",
   "category": "music",
+  "discordAppId": "1577706697319776306",
   "discordNative": true,
   "description": {
     "en-US": "Show the track you're listening to on Spotify.",

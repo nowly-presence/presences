@@ -8,6 +8,7 @@
   "regExp": "^https?://(steamdb\\.info|steamstat\\.us)/",
   "color": "#3771C8",
   "category": "gaming",
+  "discordAppId": "1577706952874795058",
   "description": {
     "en-US": "Show the SteamDB page, game, or statistic you're viewing.",
     "fr-FR": "Affichez la page, le jeu ou la statistique SteamDB que vous consultez.",

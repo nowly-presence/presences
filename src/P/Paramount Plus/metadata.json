@@ -11,6 +11,7 @@
   "regExp": "^https?://(www\\.)?paramountplus\\.com/",
   "color": "#0064FF",
   "category": "streaming",
+  "discordAppId": "1577700362293481582",
   "description": {
     "en-US": "Show the movie, series, or live sports title you're watching on Paramount+.",
     "fr-FR": "Affichez le film, la série ou le sport en direct que vous regardez sur Paramount+.",

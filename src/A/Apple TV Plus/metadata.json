@@ -11,6 +11,7 @@
   "regExp": "^https?://(tv\\.apple\\.com|www\\.apple\\.com/tv)",
   "color": "#555555",
   "category": "streaming",
+  "discordAppId": "1577669700546994357",
   "description": {
     "en-US": "Show the Apple Original series, movie, or documentary you're watching on Apple TV+.",
     "fr-FR": "Affichez la série, le film ou le documentaire Apple Originals que vous regardez sur Apple TV+.",
