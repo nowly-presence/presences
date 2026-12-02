@@ -11,6 +11,7 @@
   "regExp": "^https?://(www\\.)?canalplus\\.com/",
   "color": "#ffffff",
   "category": "streaming",
+  "discordAppId": "1577673153289658540",
   "imageProxy": {
     "hostSuffixes": [
       "thumb.canalplus.pro"
