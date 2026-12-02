@@ -5,6 +5,7 @@
   "regExp": "^https?://(www\\.)?(x|twitter)\\.com/",
   "color": "#000000",
   "category": "social",
+  "discordAppId": "1577714919271309443",
   "description": {
     "en-US": "Show what you're viewing on X.",
     "fr-FR": "Affichez ce que vous consultez sur X.",

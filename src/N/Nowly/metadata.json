@@ -12,6 +12,7 @@
   "regExp": "^https?://(?:(?:www\\.)?nowly\\.me|docs\\.nowly\\.me)/",
   "color": "#22D3EE",
   "category": "tools",
+  "discordAppId": "1510223984392671302",
   "imageProxy": {
     "hostSuffixes": [
       "cdn.nowly.me"

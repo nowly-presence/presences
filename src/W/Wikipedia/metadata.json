@@ -5,6 +5,7 @@
   "regExp": "^https?://([a-z0-9-]+\\.)?wikipedia\\.org/",
   "color": "#ffffff",
   "category": "learning",
+  "discordAppId": "1577715081272234014",
   "description": {
     "en-US": "Show the article you're reading on Wikipedia.",
     "fr-FR": "Affichez l'article que vous lisez sur Wikipédia.",
