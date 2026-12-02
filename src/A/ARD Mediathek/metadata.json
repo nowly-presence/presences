@@ -11,6 +11,7 @@
   "regExp": "^https?://(www\\.)?ardmediathek\\.de/",
   "color": "#000F2D",
   "category": "streaming",
+  "discordAppId": "1577665618105335849",
   "description": {
     "en-US": "Show the program or livestream you're watching on ARD Mediathek.",
     "fr-FR": "Affichez le programme ou le direct que vous regardez sur ARD Mediathek.",

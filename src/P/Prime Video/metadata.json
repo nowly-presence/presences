@@ -19,6 +19,7 @@
   "regExp": "^https?://(www\\.)?(primevideo\\.com|amazon\\.com|amazon\\.co\\.uk|amazon\\.de|amazon\\.co\\.jp)/",
   "color": "#0779FF",
   "category": "streaming",
+  "discordAppId": "1577663925833433128",
   "description": {
     "en-US": "Show the movie, series, or Amazon Original you're watching on Prime Video.",
     "fr-FR": "Affichez le film, la série ou l'Amazon Original que vous regardez sur Prime Video.",

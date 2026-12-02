@@ -30,6 +30,7 @@
   "regExp": "^https?://(www\\.)?amazon\\.(com|fr|de|co\\.uk|es|it|ca|co\\.jp|com\\.mx|com\\.br|in|nl|se|pl|com\\.au|sg|ae|sa|com\\.tr|com\\.be|ie|com\\.co)/",
   "color": "#FF6201",
   "category": "other",
+  "discordAppId": "1577665748275437700",
   "description": {
     "en-US": "Show what you're browsing on Amazon.",
     "fr-FR": "Affichez ce que vous parcourez sur Amazon.",

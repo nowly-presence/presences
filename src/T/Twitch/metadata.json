@@ -17,6 +17,7 @@
   "regExp": "^https?://(www|clips)\\.twitch\\.tv/",
   "color": "#9146FF",
   "category": "gaming",
+  "discordAppId": "1577663873878855852",
   "description": {
     "en-US": "Show the Twitch live, VOD, or clip you're watching.",
     "fr-FR": "Affichez le live, la VOD ou le clip Twitch que vous regardez.",

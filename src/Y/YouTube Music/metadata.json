@@ -10,6 +10,7 @@
   "regExp": "^https?://music\\.youtube\\.com/",
   "color": "#FF0000",
   "category": "music",
+  "discordAppId": "1577663797018099753",
   "description": {
     "en-US": "Show the track you're listening to on YouTube Music.",
     "fr-FR": "Affichez le titre que vous écoutez sur YouTube Music.",
