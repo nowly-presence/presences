@@ -11,6 +11,7 @@
   "regExp": "^https?://(www\\.)?disneyplus\\.com/",
   "color": "#099DAE",
   "category": "streaming",
+  "discordAppId": "1577684049651179670",
   "description": {
     "en-US": "Show the Disney, Pixar, Marvel, Star Wars, or National Geographic title you're watching.",
     "fr-FR": "Affichez le titre Disney, Pixar, Marvel, Star Wars ou National Geographic que vous regardez.",

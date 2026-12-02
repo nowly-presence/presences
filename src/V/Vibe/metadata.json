@@ -5,6 +5,7 @@
   "regExp": "^https?://chat\\.mistral\\.ai/",
   "color": "#FA500F",
   "category": "ai",
+  "discordAppId": "1577712900871815228",
   "description": {
     "en-US": "Show when you're chatting with Vibe (formerly Le Chat) by Mistral.",
     "fr-FR": "Affichez lorsque vous discutez avec Vibe (anciennement Le Chat) de Mistral.",

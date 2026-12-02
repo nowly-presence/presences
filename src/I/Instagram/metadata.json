@@ -5,6 +5,7 @@
   "regExp": "^https?://(www\\.)?instagram\\.com/",
   "color": "#E4405F",
   "category": "social",
+  "discordAppId": "1577696127296208936",
   "description": {
     "en-US": "Show what you're viewing on Instagram.",
     "fr-FR": "Affichez ce que vous consultez sur Instagram.",

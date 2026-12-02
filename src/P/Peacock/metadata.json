@@ -11,6 +11,7 @@
   "regExp": "^https?://(www\\.)?peacocktv\\.com/",
   "color": "#FCCC12",
   "category": "streaming",
+  "discordAppId": "1577700525561090161",
   "description": {
     "en-US": "Show the movie, series, or live event you're watching on Peacock.",
     "fr-FR": "Affichez le film, la série ou l'événement en direct que vous regardez sur Peacock.",

@@ -5,6 +5,7 @@
   "regExp": "^https?://(www\\.|old\\.|sh\\.)?reddit\\.com/",
   "color": "#FF4500",
   "category": "social",
+  "discordAppId": "1577701293768581250",
   "description": {
     "en-US": "Show what you're reading on Reddit.",
     "fr-FR": "Affichez ce que vous lisez sur Reddit.",

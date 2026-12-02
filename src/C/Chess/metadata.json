@@ -8,6 +8,7 @@
   "regExp": "^https?://(www\\.)?chess\\.com/",
   "color": "#81B64C",
   "category": "gaming",
+  "discordAppId": "1577675596165677066",
   "description": {
     "en-US": "Show your chess games, puzzles, analysis, and activity on Chess.com.",
     "fr-FR": "Affichez vos parties, puzzles, analyses et activités sur Chess.com.",

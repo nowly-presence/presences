@@ -16,6 +16,7 @@
   "regExp": "^https?://((www|web|create|devforum|about)\\.roblox\\.com|rbx\\.com)/",
   "color": "#335FFF",
   "category": "gaming",
+  "discordAppId": "1577701598623170657",
   "description": {
     "en-US": "Show the Roblox game, profile, or creator page you're viewing.",
     "fr-FR": "Affichez le jeu, le profil ou la page de création Roblox consulté.",

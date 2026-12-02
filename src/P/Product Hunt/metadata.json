@@ -8,6 +8,7 @@
   "regExp": "^https?://(www\\.)?producthunt\\.com/",
   "color": "#DA552F",
   "category": "social",
+  "discordAppId": "1577701081918607391",
   "description": {
     "en-US": "Show the Product Hunt product page, launch, or profile you're browsing.",
     "fr-FR": "Affichez la page produit, le launch ou le profil Product Hunt que vous consultez.",

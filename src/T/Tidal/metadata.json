@@ -11,6 +11,7 @@
   "regExp": "^https?://(listen\\.)?tidal\\.com/",
   "color": "#000000",
   "category": "music",
+  "discordAppId": "1577712519089361028",
   "description": {
     "en-US": "Show the track you're listening to on Tidal.",
     "fr-FR": "Affichez le titre que vous écoutez sur Tidal.",

@@ -5,6 +5,7 @@
   "regExp": "^https?://(www\\.)?threads\\.(net|com)/",
   "color": "#000000",
   "category": "social",
+  "discordAppId": "1577712314273104063",
   "description": {
     "en-US": "Show what you're viewing on Threads.",
     "fr-FR": "Affichez ce que vous consultez sur Threads.",
