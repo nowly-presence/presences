@@ -10,17 +10,17 @@
   "color": "#221d51",
   "category": "streaming",
   "description": {
-    "en-US": "Shows what you ware watching on catflix",
-    "fr-FR": "Ça montre ce que tu regardais sur Catflix",
-    "es-ES": "Muestra lo que estabas viendo en catflix",
-    "de-DE": "Zeigt, was du auf Catflix schaust",
-    "pt-BR": "Mostra o que você estava assistindo no catflix",
-    "pl-PL": "Pokazuje, co oglądasz na Catflix",
-    "ja-JP": "Catflixで何を見ているかを表示します",
-    "ko-KR": "Catflix에서 무엇을 보고 있는지 보여줍니다",
-    "tr-TR": "Catflix'te ne izlediğinizi gösterir",
-    "ms-MY": "Menunjukkan apa yang anda sedang tonton di Catflix",
-    "el-GR": "Δείχνει τι παρακολουθούσατε στο catflix"
+    "en-US": "Shows what you’re watching on Catflix.",
+    "fr-FR": "Ça montre ce que tu regardes sur Catflix.",
+    "es-ES": "Muestra lo que estás viendo en Catflix.",
+    "de-DE": "Zeigt, was du auf Catflix schaust.",
+    "pt-BR": "Mostra o que você está assistindo no Catflix.",
+    "pl-PL": "Pokazuje, co oglądasz na Catflix.",
+    "ja-JP": "Catflixで何を見ているかが表示されます。",
+    "ko-KR": "Catflix에서 보고 있는 콘텐츠를 보여줍니다.",
+    "tr-TR": "Catflix'te izlediklerinizi gösteriyor.",
+    "ms-MY": "Menunjukkan apa yang anda tonton di Catflix.",
+    "el-GR": "Δείχνει τι βλέπεις στο Catflix."
   },
   "features": {
     "en-US": [
