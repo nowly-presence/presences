@@ -1,0 +1,12 @@
+{
+  "watchingDetails": "見守り {tabTitle}",
+  "watchingRule1Text1": "第 {epNum} {episideTitle}話では、 {totalEps} {dubOrSub}",
+  "watchingRule2Text1": "{title}を見ている",
+  "watchingRule2Text2": "{tabTitle}を見ている",
+  "watchingRule3Text1": "エピソード {epNum} {episideTitle}、 {totalEps}",
+  "watchingRule3Text2": "{secondEpNum} {secondEpTitle}、{secondEpCount}",
+  "infoDetails": "{title}を見つめてる",
+  "infoState": "{description}",
+  "homeDetails": "閲覧",
+  "browsing": "閲覧中"
+}

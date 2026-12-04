@@ -1,0 +1,12 @@
+{
+  "watchingDetails": "izliyor {tabTitle}",
+  "watchingRule1Text1": "{epNum} {episideTitle}. bölümde {totalEps} İzliyor {dubOrSub}",
+  "watchingRule2Text1": "İzliyor {title}",
+  "watchingRule2Text2": "İzliyor {tabTitle}",
+  "watchingRule3Text1": "{epNum} {episideTitle}. bölümde {totalEps}",
+  "watchingRule3Text2": "{secondEpNum} {secondEpTitle}, {secondEpCount}",
+  "infoDetails": "Bakıyorum {title}",
+  "infoState": "{description}",
+  "homeDetails": "Gezinme",
+  "browsing": "Geziniyor"
+}

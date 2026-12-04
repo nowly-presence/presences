@@ -1,0 +1,12 @@
+{
+  "watchingDetails": "{tabTitle} 지켜보고",
+  "watchingRule1Text1": "에피소드 {epNum} {episideTitle}에서 {totalEps} 시청 {dubOrSub}",
+  "watchingRule2Text1": "지켜보 {title}",
+  "watchingRule2Text2": "지켜보 {tabTitle}",
+  "watchingRule3Text1": "에피소드 {epNum} {episideTitle}에서 {totalEps}",
+  "watchingRule3Text2": "{secondEpNum} {secondEpTitle}, {secondEpCount}",
+  "infoDetails": "{title}를 보고 있어요",
+  "infoState": "{description}",
+  "homeDetails": "브라우징",
+  "browsing": "둘러보는 중"
+}

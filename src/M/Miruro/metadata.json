@@ -1,0 +1,74 @@
+{
+  "name": "Miruro",
+  "author": {
+    "name": "Ayther-Fox",
+    "discord": "284031359704498177"
+  },
+  "url": [
+    "miruro.cx",
+    "miruro.tv",
+    "miruro.to",
+    "miruro.bz"
+  ],
+  "color": "#ffffff",
+  "category": "streaming",
+  "description": {
+    "en-US": "Shows what anime you're watching on Miruro",
+    "fr-FR": "Ça montre quel anime tu regardes sur Miruro",
+    "es-ES": "Muestra qué anime estás viendo en Miruro",
+    "de-DE": "Zeigt, auf welchem Anime du gerade schaust Miruro",
+    "pt-BR": "Mostra qual anime você está assistindo no Miruro",
+    "pl-PL": "Pokazuje, jakie anime oglądasz na Miruro",
+    "ja-JP": "どのアニメを観ているかが表示されます Miruro",
+    "ko-KR": "어떤 애니메이션을 보고 있는지 보여줘 Miruro",
+    "tr-TR": "Hangi animeyi izlediğinizi gösterir Miruro",
+    "ms-MY": "Menunjukkan anime apa yang anda tonton di Miruro",
+    "el-GR": "Δείχνει ποιο anime βλέπεις στο Miruro"
+  },
+  "features": {
+    "en-US": [
+      "Shows current anime",
+      "Shows browsing"
+    ],
+    "fr-FR": [
+      "Émissions d’anime actuels",
+      "Affiche la navigation"
+    ],
+    "es-ES": [
+      "Programas de anime actual",
+      "Muestra la navegación"
+    ],
+    "de-DE": [
+      "Zeigt aktuelles Anime",
+      "Sendungen beim Surfen"
+    ],
+    "pt-BR": [
+      "Programas de anime atuais",
+      "Mostra a navegação"
+    ],
+    "pl-PL": [
+      "Pokazuje aktualne anime",
+      "Przeglądanie pokazuje"
+    ],
+    "ja-JP": [
+      "現在放送中のアニメ",
+      "ブラウジング番組"
+    ],
+    "ko-KR": [
+      "현재 애니메이션 프로그램",
+      "화면 탐색"
+    ],
+    "tr-TR": [
+      "Güncel anime gösterileri",
+      "Tarama gösterir"
+    ],
+    "ms-MY": [
+      "Anime terkini yang ditayangkan",
+      "Memaparkan pelayaran"
+    ],
+    "el-GR": [
+      "Τρέχοντα anime της σειράς",
+      "Εμφάνιση περιήγησης"
+    ]
+  }
+}
