@@ -1,0 +1,12 @@
+{
+  "watchingDetails": "watching {tabTitle}",
+  "watchingRule1Text1": "On episode {epNum} {episideTitle}, {totalEps} Watching {dubOrSub}",
+  "watchingRule2Text1": "Watching {title}",
+  "watchingRule2Text2": "Watching {tabTitle}",
+  "watchingRule3Text1": "On episode {epNum} {episideTitle}, {totalEps}",
+  "watchingRule3Text2": "On {secondEpNum} {secondEpTitle}, {secondEpCount}",
+  "infoDetails": "Looking at {title}",
+  "infoState": "{description}",
+  "homeDetails": "Browsing",
+  "browsing": "Browsing"
+}

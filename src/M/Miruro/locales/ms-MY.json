@@ -1,0 +1,12 @@
+{
+  "watchingDetails": "memerhati {tabTitle}",
+  "watchingRule1Text1": "Pada episod {epNum} {episideTitle}, {totalEps} Menonton {dubOrSub}",
+  "watchingRule2Text1": "Menonton {title}",
+  "watchingRule2Text2": "Menonton {tabTitle}",
+  "watchingRule3Text1": "Pada episod {epNum} {episideTitle}, {totalEps}",
+  "watchingRule3Text2": "Pada {secondEpNum} {secondEpTitle}, {secondEpCount}",
+  "infoDetails": "Melihat {title}",
+  "infoState": "{description}",
+  "homeDetails": "Melayari",
+  "browsing": "Melayari"
+}

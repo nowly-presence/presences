@@ -1,0 +1,12 @@
+{
+  "watchingDetails": "παρακολουθώντας {tabTitle}",
+  "watchingRule1Text1": "Στο επεισόδιο {epNum} {episideTitle}, {totalEps} Παρακολουθώντας {dubOrSub}",
+  "watchingRule2Text1": "Παρακολουθώντας {title}",
+  "watchingRule2Text2": "Παρακολουθώντας {tabTitle}",
+  "watchingRule3Text1": "Στο επεισόδιο {epNum} {episideTitle}, {totalEps}",
+  "watchingRule3Text2": "Στις {secondEpNum} {secondEpTitle}, {secondEpCount}",
+  "infoDetails": "Κοιτάζω {title}",
+  "infoState": "{description}",
+  "homeDetails": "Περιήγηση",
+  "browsing": "Περιηγείται"
+}

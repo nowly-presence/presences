@@ -1,0 +1,12 @@
+{
+  "watchingDetails": "Beobachten {tabTitle}",
+  "watchingRule1Text1": "In Folge {epNum} {episideTitle} {totalEps} Watching {dubOrSub}",
+  "watchingRule2Text1": "Beobachten {title}",
+  "watchingRule2Text2": "Beobachten {tabTitle}",
+  "watchingRule3Text1": "In Folge {epNum} {episideTitle} {totalEps}",
+  "watchingRule3Text2": "Am {secondEpNum} {secondEpTitle} {secondEpCount}",
+  "infoDetails": "Ich schaue {title}",
+  "infoState": "{description}",
+  "homeDetails": "Stöbern",
+  "browsing": "Stöbert"
+}

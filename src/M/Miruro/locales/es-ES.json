@@ -1,0 +1,12 @@
+{
+  "watchingDetails": "viendo {tabTitle}",
+  "watchingRule1Text1": "En el episodio {epNum} {episideTitle}, {totalEps} Viendo {dubOrSub}",
+  "watchingRule2Text1": "Viendo {title}",
+  "watchingRule2Text2": "Viendo {tabTitle}",
+  "watchingRule3Text1": "En el episodio {epNum} {episideTitle}, {totalEps}",
+  "watchingRule3Text2": "El {secondEpNum} {secondEpTitle}, {secondEpCount}",
+  "infoDetails": "Mirando {title}",
+  "infoState": "{description}",
+  "homeDetails": "Navegación",
+  "browsing": "Navegando"
+}

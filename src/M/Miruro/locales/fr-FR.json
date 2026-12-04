@@ -1,0 +1,12 @@
+{
+  "watchingDetails": "Regarder {tabTitle}",
+  "watchingRule1Text1": "À l’épisode {epNum} {episideTitle}, {totalEps} Watching {dubOrSub}",
+  "watchingRule2Text1": "Regarder {title}",
+  "watchingRule2Text2": "Regarder {tabTitle}",
+  "watchingRule3Text1": "À l’épisode {epNum} {episideTitle}, {totalEps}",
+  "watchingRule3Text2": "Le {secondEpNum} {secondEpTitle}, {secondEpCount}",
+  "infoDetails": "Je regarde {title}",
+  "infoState": "{description}",
+  "homeDetails": "Navigation",
+  "browsing": "Navigue"
+}
