@@ -192,6 +192,10 @@ This repository contains the website-specific presence definitions used by [Nowl
       <b>SteamDB</b>
     </td>
     <td align="center">
+      <img src="https://cdn.nowly.me/presences/suno/assets/logo.png" width="48" height="48" alt="Suno"><br>
+      <b>Suno</b>
+    </td>
+    <td align="center">
       <img src="https://cdn.nowly.me/presences/threads/assets/logo.png" width="48" height="48" alt="Threads"><br>
       <b>Threads</b>
     </td>
@@ -199,12 +203,12 @@ This repository contains the website-specific presence definitions used by [Nowl
       <img src="https://cdn.nowly.me/presences/tidal/assets/logo.png" width="48" height="48" alt="Tidal"><br>
       <b>Tidal</b>
     </td>
+  </tr>
+  <tr>
     <td align="center">
       <img src="https://cdn.nowly.me/presences/tiktok/assets/logo.png" width="48" height="48" alt="TikTok"><br>
       <b>TikTok</b>
     </td>
-  </tr>
-  <tr>
     <td align="center">
       <img src="https://cdn.nowly.me/presences/twitch/assets/logo.png" width="48" height="48" alt="Twitch"><br>
       <b>Twitch</b>
@@ -221,12 +225,12 @@ This repository contains the website-specific presence definitions used by [Nowl
       <img src="https://cdn.nowly.me/presences/wikipedia/assets/logo.png" width="48" height="48" alt="Wikipedia"><br>
       <b>Wikipedia</b>
     </td>
+  </tr>
+  <tr>
     <td align="center">
       <img src="https://cdn.nowly.me/presences/x/assets/logo.png" width="48" height="48" alt="X"><br>
       <b>X</b>
     </td>
-  </tr>
-  <tr>
     <td align="center">
       <img src="https://cdn.nowly.me/presences/youtube/assets/logo.png" width="48" height="48" alt="YouTube"><br>
       <b>YouTube</b>
