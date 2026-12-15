@@ -1,0 +1,118 @@
+{
+  "name": "Suno",
+  "author": {
+    "name": "Gaëtan H",
+    "discord": "504392983244832780"
+  },
+  "url": [
+    "suno.com"
+  ],
+  "color": "#ff4e27",
+  "category": "music",
+  "discordAppId": "1582027988155900017",
+  "description": {
+    "fr-FR": "Créez des chansons originales grâce à l'intelligence artificielle.",
+    "en-US": "Create original songs thanks to artificial intelligence.",
+    "es-ES": "Crea canciones originales gracias a la inteligencia artificial.",
+    "de-DE": "Erstelle eigene Songs dank künstlicher Intelligenz.",
+    "pt-BR": "Crie músicas originais graças à inteligência artificial.",
+    "pl-PL": "Twórz oryginalne utwory dzięki sztucznej inteligencji.",
+    "ja-JP": "人工知能のおかげでオリジナルの曲を作ろう。",
+    "ko-KR": "인공지능 덕분에 오리지널 곡을 만들어보세요.",
+    "tr-TR": "Yapay zeka sayesinde özgün şarkılar yaratın.",
+    "ms-MY": "Cipta lagu asli hasil kecerdasan buatan.",
+    "el-GR": "Δημιουργήστε πρωτότυπα τραγούδια χάρη στην τεχνητή νοημοσύνη."
+  },
+  "longDescription": {
+    "fr-FR": "Suno est une plateforme de création musicale basée sur l'intelligence artificielle. Transformez vos idées, vos paroles ou de simples descriptions en chansons complètes avec voix, instruments et arrangements. Explorez différents genres musicaux, créez des morceaux instrumentaux, remixez vos créations et partagez votre musique avec la communauté.",
+    "en-US": "Suno is an AI-based music creation platform. Turn your ideas, lyrics, or simple descriptions into full songs with voices, instruments, and arrangements. Explore different musical genres, create instrumental tracks, remix your creations, and share your music with the community.",
+    "es-ES": "Suno es una plataforma de creación musical basada en IA. Convierte tus ideas, letras o descripciones simples en canciones completas con voces, instrumentos y arreglos. Explora diferentes géneros musicales, crea pistas instrumentales, remezcla tus creaciones y comparte tu música con la comunidad.",
+    "de-DE": "Suno ist eine KI-basierte Plattform zur Musikerstellung. Verwandeln Sie Ihre Ideen, Texte oder einfachen Beschreibungen in vollständige Songs mit Stimmen, Instrumenten und Arrangements. Erkunden Sie verschiedene Musikgenres, erstellen Sie instrumentale Tracks, remixen Sie Ihre Kreationen und teilen Sie Ihre Musik mit der Community.",
+    "pt-BR": "Suno é uma plataforma de criação musical baseada em IA. Transforme suas ideias, letras ou descrições simples em músicas completas com vozes, instrumentos e arranjos. Explore diferentes gêneros musicais, crie faixas instrumentais, remixe suas criações e compartilhe sua música com a comunidade.",
+    "pl-PL": "Suno to platforma do tworzenia muzyki oparta na AI. Zamień swoje pomysły, teksty piosenek lub proste opisy w pełne piosenki z głosami, instrumentami i aranżacjami. Odkrywaj różne gatunki muzyczne, twórz utwory instrumentalne, remiksuj swoje dzieła i dziel się muzyką ze społecznością.",
+    "ja-JP": "Suno は AI ベースの音楽制作プラットフォームです。アイデアや歌詞、シンプルな説明を、声や楽器、アレンジ付きの完全な楽曲に変えましょう。さまざまな音楽ジャンルを探求し、インストゥルメンタルトラックを作成し、作品をリミックスし、コミュニティと音楽を共有しましょう。",
+    "ko-KR": "Suno 는 AI 기반 음악 제작 플랫폼입니다. 아이디어, 가사, 간단한 설명을 목소리, 악기, 편곡이 포함된 완전한 노래로 바꿔보세요. 다양한 음악 장르를 탐색하고, 기악 트랙을 만들고, 창작물을 리믹스하며, 커뮤니티와 음악을 공유하세요.",
+    "tr-TR": "Suno , yapay zeka tabanlı bir müzik oluşturma platformudur. Fikirlerinizi, sözlerinizi veya basit açıklamalarınızı sesler, enstrümanlar ve düzenlemelerle dolu tam şarkılara dönüştürün. Farklı müzik türlerini keşfedin, enstrümantal parçalar oluşturun, eserlerinizi remiks yapın ve müziğinizi toplulukla paylaşın.",
+    "ms-MY": "Suno adalah platform penciptaan muzik berasaskan AI. Ubah idea, lirik, atau penerangan ringkas anda menjadi lagu penuh dengan suara, alat muzik, dan susunan. Terokai pelbagai genre muzik, cipta trek instrumental, remix ciptaan anda, dan kongsi muzik anda dengan komuniti.",
+    "el-GR": "Suno είναι μια πλατφόρμα δημιουργίας μουσικής βασισμένη στην τεχνητή νοημοσύνη. Μετατρέψτε τις ιδέες, τους στίχους ή τις απλές περιγραφές σας σε ολοκληρωμένα τραγούδια με φωνές, όργανα και ενορχηστρώσεις. Εξερευνήστε διαφορετικά μουσικά είδη, δημιουργήστε ορχηστρικά κομμάτια, κάντε remix τις δημιουργίες σας και μοιραστείτε τη μουσική σας με την κοινότητα."
+  },
+  "features": {
+    "fr-FR": [
+      "Affiche la création musicale en cours sur Suno.",
+      "Affiche le morceau actuellement écouté.",
+      "Indique lorsque vous explorez la bibliothèque musicale.",
+      "Détecte lorsque vous utilisez les outils de création musicale.",
+      "Affiche votre activité sur la plateforme Suno."
+    ],
+    "en-US": [
+      "Displays the current music creation on Suno.",
+      "Displays the currently played track.",
+      "Indicates when you browse the music library.",
+      "Detects when you use music creation tools.",
+      "Displays your activity on the Sunoplatform."
+    ],
+    "es-ES": [
+      "Muestra la creación musical actual en Suno.",
+      "Muestra la pista que se reproduce actualmente.",
+      "Indica cuando navegas por la biblioteca de música.",
+      "Detecta cuando usas herramientas de creación musical.",
+      "Muestra tu actividad en la plataforma Suno."
+    ],
+    "de-DE": [
+      "Zeigt die aktuelle Musikerstellung auf Sunoan.",
+      "Zeigt die aktuell abgespielte Spur an.",
+      "Zeigt an, wann Sie die Musikbibliothek durchsuchen.",
+      "Erkennt, wenn du Musikerstellungstools verwendest.",
+      "Zeigt Ihre Aktivitäten auf der Suno-Plattform an."
+    ],
+    "pt-BR": [
+      "Exibe a criação musical atual em Suno.",
+      "Exibe a faixa atualmente reproduzida.",
+      "Indica quando você navega pela biblioteca de música.",
+      "Detecta quando você usa ferramentas de criação musical.",
+      "Exibe sua atividade na plataforma Suno."
+    ],
+    "pl-PL": [
+      "Wyświetla aktualne tworzenie muzyki na Suno.",
+      "Wyświetla aktualnie odtwarzaną ścieżkę.",
+      "Wskazuje, kiedy przeglądasz bibliotekę muzyczną.",
+      "Wykrywa, kiedy używasz narzędzi do tworzenia muzyki.",
+      "Wyświetla Twoją aktywność na platformie Suno."
+    ],
+    "ja-JP": [
+      "Sunoに現在の音楽作成を表示します。",
+      "現在再生されているトラックを表示します。",
+      "音楽ライブラリを閲覧したタイミングを示します。",
+      "音楽制作ツールの使用を検知します。",
+      "Sunoプラットフォーム上であなたの活動を表示します。"
+    ],
+    "ko-KR": [
+      "Suno에 현재 생성된 음악 상태를 표시합니다.",
+      "현재 재생 중인 트랙을 표시합니다.",
+      "음악 라이브러리를 탐색할 때 표시합니다.",
+      "음악 제작 도구를 사용할 때 감지합니다.",
+      "Suno플랫폼에서 활동 내역을 표시합니다."
+    ],
+    "tr-TR": [
+      "Sunoüzerinde mevcut müzik oluşturulmasını gösterir.",
+      "Şu anda çalınan parçayı gösterir.",
+      "Müzik kütüphanesini ne zaman gezdiğinizi belirtir.",
+      "Müzik oluşturma araçlarını kullandığınızda algılar.",
+      "Sunoplatformundaki etkinliğinizi gösterir."
+    ],
+    "ms-MY": [
+      "Memaparkan penciptaan muzik semasa pada Suno.",
+      "Memaparkan trek yang sedang dimainkan.",
+      "Menunjukkan bila anda melayari perpustakaan muzik.",
+      "Mengesan apabila anda menggunakan alat penciptaan muzik.",
+      "Memaparkan aktiviti anda di platform Suno."
+    ],
+    "el-GR": [
+      "Εμφανίζει την τρέχουσα δημιουργία μουσικής στο Suno.",
+      "Εμφανίζει το τρέχον αναπαραγόμενο κομμάτι.",
+      "Δείχνει πότε περιηγείστε στη μουσική βιβλιοθήκη.",
+      "Ανιχνεύει πότε χρησιμοποιείτε εργαλεία δημιουργίας μουσικής.",
+      "Εμφανίζει τη δραστηριότητά σας στην πλατφόρμα Suno."
+    ]
+  }
+}
