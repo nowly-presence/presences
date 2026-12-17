@@ -36,38 +36,16 @@
     "el-GR": "Apple Podcasts είναι η επίσημη πλατφόρμα και ο κατάλογος της Apple για ανακάλυψη, streaming και εγγραφή σε podcasts ήχου και βίντεο. Αρχικά λανσαρίστηκε μέσα στο iTunes το 2005 και διαχωρίστηκε σε αυτόνομη εφαρμογή το 2012, λειτουργώντας ως ένα από τα μεγαλύτερα οικοσυστήματα podcast παγκοσμίως, συνδέοντας εκατομμύρια δωρεάν και επί πληρωμή εκπομπές με τους ακροατές."
   },
   "features": {
-    "en-US": [
-      "Podcasts"
-    ],
-    "fr-FR": [
-      "Podcasts"
-    ],
-    "es-ES": [
-      "Podcasts"
-    ],
-    "de-DE": [
-      "Podcasts"
-    ],
-    "pt-BR": [
-      "Podcasts"
-    ],
-    "pl-PL": [
-      "Podcasty"
-    ],
-    "ja-JP": [
-      "ポッドキャスト"
-    ],
-    "ko-KR": [
-      "팟캐스트"
-    ],
-    "tr-TR": [
-      "Podcastler"
-    ],
-    "ms-MY": [
-      "Podcast"
-    ],
-    "el-GR": [
-      "Podcasts"
-    ]
+    "en-US": ["Show your podcast playback"],
+    "fr-FR": ["Afficher la lecture de votre podcast"],
+    "es-ES": ["Mostrar la reproducción de tu podcast"],
+    "de-DE": ["Die Wiedergabe deines Podcasts anzeigen"],
+    "pt-BR": ["Mostrar a reprodução do seu podcast"],
+    "pl-PL": ["Wyświetlanie odtwarzania Twojego podcastu"],
+    "ja-JP": ["ポッドキャストの再生状況を表示"],
+    "ko-KR": ["팟캐스트 재생 상태 표시"],
+    "tr-TR": ["Podcast oynatmanı göster"],
+    "ms-MY": ["Papar main balik podcast anda"],
+    "el-GR": ["Εμφάνιση της αναπαραγωγής του podcast σου"]
   }
 }
