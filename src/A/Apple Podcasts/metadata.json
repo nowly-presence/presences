@@ -1,0 +1,51 @@
+{
+  "name": "Apple Podcasts",
+  "author": {
+    "name": "‧₊˚🎄✩ wintr₊˚🦌⊹♡",
+    "discord": "572564345565872128"
+  },
+  "url": [
+    "podcasts.apple.com"
+  ],
+  "color": "#e44df6",
+  "category": "streaming",
+  "description": {
+    "en-US": "Apple Podcasts is Apple's audio and video podcast platform.",
+    "fr-FR": "Apple Podcasts est la plateforme de podcasts audio et vidéo d’Apple.",
+    "es-ES": "Apple Podcasts es la plataforma de podcasts de audio y vídeo de Apple.",
+    "de-DE": "Apple Podcasts ist Apples Audio- und Video-Podcast-Plattform.",
+    "pt-BR": "Apple Podcasts é a plataforma de podcasts de áudio e vídeo da Apple.",
+    "pl-PL": "Apple Podcasts to platforma podcastów audio i wideo Apple.",
+    "ja-JP": "Apple Podcasts はAppleの音声・ビデオポッドキャストプラットフォームです。",
+    "ko-KR": "Apple Podcasts 애플의 오디오 및 비디오 팟캐스트 플랫폼입니다.",
+    "tr-TR": "Apple Podcasts , Apple'ın sesli ve video podcast platformudur.",
+    "ms-MY": "Apple Podcasts adalah platform podcast audio dan video Apple.",
+    "el-GR": "Apple Podcasts είναι η πλατφόρμα ηχητικών και βίντεο podcast της Apple."
+  },
+  "longDescription": {
+    "en-US": "Apple Podcasts is Apple's official platform and directory for discovering, streaming, and subscribing to audio and video podcasts. Originally launched inside iTunes in 2005 and split into a standalone app in 2012, it acts as one of the world's largest podcast ecosystems, connecting millions of free and paid shows to listeners.",
+    "fr-FR": "Apple Podcasts est la plateforme officielle et l’annuaire d’Apple pour découvrir, diffuser en streaming et s’abonner à des podcasts audio et vidéo. Initialement lancé dans iTunes en 2005 et scindé en application autonome en 2012, il constitue l’un des plus grands écosystèmes de podcasts au monde, reliant des millions d’émissions gratuites et payantes aux auditeurs.",
+    "es-ES": "Apple Podcasts es la plataforma y directorio oficial de Apple para descubrir, reproducir en streaming y suscribirse a podcasts de audio y vídeo. Originalmente lanzado dentro de iTunes en 2005 y dividido en una app independiente en 2012, actúa como uno de los ecosistemas de podcasts más grandes del mundo, conectando millones de programas gratuitos y de pago con los oyentes.",
+    "de-DE": "Apple Podcasts ist Apples offizielle Plattform und Katalog zum Entdecken, Streamen und Abonnieren von Audio- und Video-Podcasts. Ursprünglich 2005 in iTunes gestartet und 2012 als eigenständige App aufgeteilt, fungiert es als eines der größten Podcast-Ökosysteme der Welt und verbindet Millionen kostenloser und kostenpflichtiger Sendungen mit Hörern.",
+    "pt-BR": "Apple Podcasts é a plataforma oficial e diretório da Apple para descobrir, transmitir e assinar podcasts de áudio e vídeo. Originalmente lançado dentro do iTunes em 2005 e dividido em um aplicativo independente em 2012, atua como um dos maiores ecossistemas de podcasts do mundo, conectando milhões de programas gratuitos e pagos aos ouvintes.",
+    "pl-PL": "Apple Podcasts to oficjalna platforma i katalog Apple do odkrywania, streamowania i subskrypcji podcastów audio i wideo. Początkowo uruchomiony w iTunes w 2005 roku, a w 2012 roku podzielony na samodzielną aplikację, działa jako jeden z największych ekosystemów podcastów na świecie, łącząc miliony darmowych i płatnych programów ze słuchaczami.",
+    "ja-JP": "Apple Podcasts はAppleの公式プラットフォームであり、音声および動画ポッドキャストの発見、ストリーミング、購読のためのディレクトリです。2005年にiTunes内で初めて立ち上げられ、2012年に独立したアプリに分割されたこのプラットフォームは、世界最大級のポッドキャストエコシステムの一つとして機能し、数百万もの無料・有料番組をリスナーとつなげています。",
+    "ko-KR": "Apple Podcasts 는 애플이 오디오 및 비디오 팟캐스트를 발견, 스트리밍, 구독할 수 있는 공식 플랫폼이자 디렉토리입니다. 2005년 iTunes에 처음 출시되어 2012년에 독립 실행형 앱으로 분리된 이 앱은 세계 최대 규모의 팟캐스트 생태계 중 하나로, 수백만 개의 무료 및 유료 프로그램을 청취자들에게 연결해 줍니다.",
+    "tr-TR": "Apple Podcasts , Apple'ın sesli ve video podcastlerini keşfetme, dinleme ve abonelik için resmi platformu ve dizinidir. İlk olarak 2005 yılında iTunes içinde başlatılan ve 2012'de bağımsız bir uygulamaya ayrılan bu platform, dünyanın en büyük podcast ekosistemlerinden biri olarak işlev görür ve milyonlarca ücretsiz ve ücretli programı dinleyicilere bağlar.",
+    "ms-MY": "Apple Podcasts ialah platform dan direktori rasmi Apple untuk menemui, mentrim, dan melanggan podcast audio dan video. Pada asalnya dilancarkan dalam iTunes pada tahun 2005 dan dipisahkan menjadi aplikasi berdiri sendiri pada tahun 2012, ia berfungsi sebagai salah satu ekosistem podcast terbesar di dunia, menghubungkan jutaan rancangan percuma dan berbayar kepada pendengar.",
+    "el-GR": "Apple Podcasts είναι η επίσημη πλατφόρμα και ο κατάλογος της Apple για ανακάλυψη, streaming και εγγραφή σε podcasts ήχου και βίντεο. Αρχικά λανσαρίστηκε μέσα στο iTunes το 2005 και διαχωρίστηκε σε αυτόνομη εφαρμογή το 2012, λειτουργώντας ως ένα από τα μεγαλύτερα οικοσυστήματα podcast παγκοσμίως, συνδέοντας εκατομμύρια δωρεάν και επί πληρωμή εκπομπές με τους ακροατές."
+  },
+  "features": {
+    "en-US": ["Show your podcast playback"],
+    "fr-FR": ["Afficher la lecture de votre podcast"],
+    "es-ES": ["Mostrar la reproducción de tu podcast"],
+    "de-DE": ["Die Wiedergabe deines Podcasts anzeigen"],
+    "pt-BR": ["Mostrar a reprodução do seu podcast"],
+    "pl-PL": ["Wyświetlanie odtwarzania Twojego podcastu"],
+    "ja-JP": ["ポッドキャストの再生状況を表示"],
+    "ko-KR": ["팟캐스트 재생 상태 표시"],
+    "tr-TR": ["Podcast oynatmanı göster"],
+    "ms-MY": ["Papar main balik podcast anda"],
+    "el-GR": ["Εμφάνιση της αναπαραγωγής του podcast σου"]
+  }
+}
