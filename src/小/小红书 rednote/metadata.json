@@ -1,0 +1,74 @@
+{
+  "name": "小红书 rednote",
+  "author": {
+    "name": "‧₊˚🎄✩ wintr₊˚🦌⊹♡",
+    "discord": "572564345565872128"
+  },
+  "url": [
+    "rednote.com",
+    "xiaohongshu.com"
+  ],
+  "color": "#ff4747",
+  "category": "social",
+  "description": {
+    "en-US": "Xiaohongshu (RedNote) is a popular Chinese lifestyle, social media, and e-commerce platform.",
+    "fr-FR": "Xiaohongshu (RedNote) est une plateforme chinoise populaire de mode de vie, de réseaux sociaux et de commerce",
+    "es-ES": "Xiaohongshu (RedNote) es una popular plataforma china de estilo de vida, redes sociales y comercio electrónico.",
+    "de-DE": "Xiaohongshu (RedNote) ist eine beliebte chinesische Plattform für Lifestyle, soziale Medien und E-Commerce.",
+    "pt-BR": "Xiaohongshu (RedNote) é uma popular plataforma chinesa de estilo de vida, mídias sociais e e-commerce.",
+    "pl-PL": "Xiaohongshu (RedNote) to popularna chińska platforma lifestyle'owa, mediów społecznościowych i e-commerce.",
+    "ja-JP": "Xiaohongshu(RedNote)は、中国で人気のあるライフスタイル、ソーシャルメディア、そしてECプラットフォームです。",
+    "ko-KR": "샤오훙슈(RedNote)는 인기 있는 중국의 라이프스타일, 소셜 미디어, 전자상거래 플랫폼입니다.",
+    "tr-TR": "Xiaohongshu (RedNote), popüler bir Çin yaşam tarzı, sosyal medya ve e-ticaret platformudur.",
+    "ms-MY": "Xiaohongshu (RedNote) adalah platform gaya hidup, media sosial, dan e-dagang Cina yang popular.",
+    "el-GR": "Το Xiaohongshu (RedNote) είναι μια δημοφιλής κινεζική πλατφόρμα lifestyle, κοινωνικών μέσων και ηλεκτρονικού εμπορίου."
+  },
+  "longDescription": {
+    "en-US": "Xiaohongshu (RedNote) is a popular Chinese lifestyle, social media, and e-commerce platform. Often described as a blend of Instagram, Pinterest, and Amazon, it allows users to share photos, short videos, and detailed reviews (\"notes\") while discovering and buying products directly within the app.",
+    "fr-FR": "Xiaohongshu (RedNote) est une plateforme chinoise populaire de mode de vie, de réseaux sociaux et de commerce électronique. Souvent décrite comme un mélange d’Instagram, Pinterest et Amazon, elle permet aux utilisateurs de partager des photos, de courtes vidéos et des avis détaillés (« notes ») tout en découvrant et en achetant des produits directement dans l’application.",
+    "es-ES": "Xiaohongshu (RedNote) es una popular plataforma china de estilo de vida, redes sociales y comercio electrónico. A menudo descrita como una mezcla de Instagram, Pinterest y Amazon, permite a los usuarios compartir fotos, vídeos cortos y reseñas detalladas (\"notas\") mientras descubren y compran productos directamente dentro de la app.",
+    "de-DE": "Xiaohongshu (RedNote) ist eine beliebte chinesische Plattform für Lifestyle, soziale Medien und E-Commerce. Oft beschrieben als eine Mischung aus Instagram, Pinterest und Amazon, ermöglicht es Nutzern, Fotos, kurze Videos und detaillierte Bewertungen (\"Notizen\") zu teilen, während sie Produkte direkt innerhalb der App entdecken und kaufen.",
+    "pt-BR": "Xiaohongshu (RedNote) é uma popular plataforma chinesa de estilo de vida, mídias sociais e comércio eletrônico. Frequentemente descrita como uma mistura de Instagram, Pinterest e Amazon, ela permite que os usuários compartilhem fotos, vídeos curtos e avaliações detalhadas (\"notas\") enquanto descobrem e compram produtos diretamente dentro do aplicativo.",
+    "pl-PL": "Xiaohongshu (RedNote) to popularna chińska platforma lifestyle'owa, mediów społecznościowych i e-commerce. Często opisywana jako połączenie Instagrama, Pinteresta i Amazona, pozwala użytkownikom dzielić się zdjęciami, krótkimi filmami i szczegółowymi recenzjami (\"notatkami\") podczas odkrywania i kupowania produktów bezpośrednio w aplikacji.",
+    "ja-JP": "Xiaohongshu(RedNote)は、中国で人気のあるライフスタイル、ソーシャルメディア、そしてECプラットフォームです。Instagram、Pinterest、Amazonの融合体とよく説明されており、ユーザーは写真や短い動画、詳細なレビュー(「メモ」)を共有しながら、アプリ内で直接商品を発見し購入することができます。",
+    "ko-KR": "샤오훙슈(RedNote)는 중국에서 인기 있는 라이프스타일, 소셜 미디어, 전자상거래 플랫폼입니다. 인스타그램, 핀터레스트, 아마존의 혼합체로 자주 설명되며, 사용자가 사진, 짧은 동영상, 상세한 리뷰(\"노트\")를 공유하면서 앱 내에서 직접 제품을 발견하고 구매할 수 있습니다.",
+    "tr-TR": "Xiaohongshu (RedNote), popüler bir Çin yaşam tarzı, sosyal medya ve e-ticaret platformudur. Genellikle Instagram, Pinterest ve Amazon'un bir karışımı olarak tanımlanan bu platform, kullanıcıların fotoğrafları, kısa videoları ve detaylı incelemeleri (\"notlar\") paylaşırken ürünleri doğrudan uygulama içinde keşfetmelerine ve satın almalarına olanak tanır.",
+    "ms-MY": "Xiaohongshu (RedNote) ialah platform gaya hidup, media sosial, dan e-dagang yang popular di China. Sering digambarkan sebagai gabungan Instagram, Pinterest, dan Amazon, ia membolehkan pengguna berkongsi foto, video pendek, dan ulasan terperinci (\"nota\") sambil menemui dan membeli produk secara langsung dalam aplikasi.",
+    "el-GR": "Το Xiaohongshu (RedNote) είναι μια δημοφιλής κινεζική πλατφόρμα lifestyle, κοινωνικών μέσων και ηλεκτρονικού εμπορίου. Συχνά περιγράφεται ως ένας συνδυασμός Instagram, Pinterest και Amazon, επιτρέποντας στους χρήστες να μοιράζονται φωτογραφίες, σύντομα βίντεο και λεπτομερείς κριτικές (\"σημειώσεις\") ενώ ανακαλύπτουν και αγοράζουν προϊόντα απευθείας μέσα στην εφαρμογή."
+  },
+  "features": {
+    "en-US": [
+      "social"
+    ],
+    "fr-FR": [
+      "Social"
+    ],
+    "es-ES": [
+      "Social"
+    ],
+    "de-DE": [
+      "Sozial"
+    ],
+    "pt-BR": [
+      "Social"
+    ],
+    "pl-PL": [
+      "społeczny"
+    ],
+    "ja-JP": [
+      "ソーシャル"
+    ],
+    "ko-KR": [
+      "사회적"
+    ],
+    "tr-TR": [
+      "sosyal"
+    ],
+    "ms-MY": [
+      "sosial"
+    ],
+    "el-GR": [
+      "κοινωνικός"
+    ]
+  }
+}
