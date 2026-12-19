@@ -1,5 +1,5 @@
 {
-  "xhsPostDetails": "Παρακολουθώντας την ανάρτηση του {postAuthor}",
+  "xhsPostDetails": "Βλέπει την ανάρτηση του {postAuthor}",
   "xhsPostState": "{postTitle}",
-  "homepageDetails": "Περιήγηση στην αρχική σελίδα"
+  "homepageDetails": "Περιηγείται στην αρχική σελίδα"
 }

@@ -1,5 +1,5 @@
 {
-  "xhsPostDetails": "Ich sehe {postAuthor}'s Beitrag",
+  "xhsPostDetails": "Schaut sich den Beitrag von {postAuthor} an",
   "xhsPostState": "{postTitle}",
-  "homepageDetails": "Surfen auf der Startseite"
+  "homepageDetails": "Stöbert auf der Startseite"
 }

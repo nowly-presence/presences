@@ -1,5 +1,5 @@
 {
-  "xhsPostDetails": "Assistindo ao post do {postAuthor}",
+  "xhsPostDetails": "Assistindo ao post de {postAuthor}",
   "xhsPostState": "{postTitle}",
   "homepageDetails": "Navegando na página inicial"
 }

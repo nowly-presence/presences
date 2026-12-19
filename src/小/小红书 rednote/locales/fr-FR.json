@@ -1,5 +1,5 @@
 {
-  "xhsPostDetails": "En regardant le post de {postAuthor}",
+  "xhsPostDetails": "Regarde le post de {postAuthor}",
   "xhsPostState": "{postTitle}",
-  "homepageDetails": "Navigation sur la page d’accueil"
+  "homepageDetails": "Navigue sur la page d’accueil"
 }

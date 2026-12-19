@@ -1,5 +1,5 @@
 {
-  "xhsPostDetails": "{postAuthor}'nin gönderisini izlemek",
+  "xhsPostDetails": "{postAuthor} kullanıcısının gönderisine bakıyor",
   "xhsPostState": "{postTitle}",
-  "homepageDetails": "Ana sayfada gezinme"
+  "homepageDetails": "Ana sayfada geziniyor"
 }

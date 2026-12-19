@@ -1,5 +1,5 @@
 {
-  "xhsPostDetails": "Oglądam post {postAuthor}",
+  "xhsPostDetails": "Ogląda post użytkownika {postAuthor}",
   "xhsPostState": "{postTitle}",
-  "homepageDetails": "Przeglądanie strony głównej"
+  "homepageDetails": "Przegląda stronę główną"
 }
