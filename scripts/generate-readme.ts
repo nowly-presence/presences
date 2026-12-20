@@ -19,7 +19,7 @@ const loadPresences = (): Presence[] => {
   const presences: Presence[] = [];
 
   for (const entry of entries) {
-    if (!entry.isDirectory() || !/^[A-Z]$/.test(entry.name)) continue;
+    if (!entry.isDirectory() || !/^[\p{L}\p{N}]$/u.test(entry.name)) continue;
 
     const letterDir = join(srcDir, entry.name);
     for (const sub of readdirSync(letterDir, { withFileTypes: true })) {

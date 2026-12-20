@@ -5,7 +5,7 @@ import type {
   PresenceAction,
 } from "./types"
 
-const PRESENCE_FILE_PATTERN = /^src\/([A-Z#])\/([^/]+)(?:\/|$)/
+const PRESENCE_FILE_PATTERN = /^src\/([\p{L}\p{N}#])\/([^/]+)(?:\/|$)/u
 
 const ACTION_PRIORITY: Record<PresenceAction, number> = {
   removed: 1,

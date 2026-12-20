@@ -170,7 +170,7 @@ const main = async (): Promise<void> => {
   const presences: PresenceInfo[] = []
 
   for (const entry of readdirSync(srcDir, { withFileTypes: true })) {
-    if (!entry.isDirectory() || !/^[A-Z#]$/.test(entry.name)) continue
+    if (!entry.isDirectory() || !/^[\p{L}\p{N}#]$/u.test(entry.name)) continue
     const letterDir = join(srcDir, entry.name)
     for (const sub of readdirSync(letterDir, { withFileTypes: true })) {
       if (!sub.isDirectory()) continue
