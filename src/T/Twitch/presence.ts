@@ -217,7 +217,7 @@ presence.on("UpdateData", async (ctx) => {
     const avatar = findStreamerAvatar(streamer)
 
     await presence.setActivity({
-      name: ctx.settings.showMediaTitle ? title : undefined,
+      name: ctx.settings.showMediaTitle ? title : streamer,
       details: title || strings.live,
       detailsUrl: window.location.href.split(/[?#]/)[0],
       state: streamer ? `${streamer}${game ? ` - ${game}` : ""}` : game,
@@ -250,7 +250,7 @@ presence.on("UpdateData", async (ctx) => {
     const avatar = findStreamerAvatar(streamer)
 
     const data: Parameters<typeof presence.setActivity>[0] = {
-      name: ctx.settings.showMediaTitle ? title : undefined,
+      name: ctx.settings.showMediaTitle ? title : streamer,
       details: title || strings.vod,
       detailsUrl: window.location.href.split(/[?#]/)[0],
       state: streamer,
@@ -288,7 +288,7 @@ presence.on("UpdateData", async (ctx) => {
     const avatar = findStreamerAvatar(creator)
 
     const data: Parameters<typeof presence.setActivity>[0] = {
-      name: ctx.settings.showMediaTitle ? title : undefined,
+      name: ctx.settings.showMediaTitle ? title : creator,
       details: title || strings.clip,
       detailsUrl: window.location.href.split(/[?#]/)[0],
       state: creator,
