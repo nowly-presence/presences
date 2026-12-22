@@ -178,11 +178,15 @@ This repository contains the website-specific presence definitions used by [Nowl
       <b>Roblox</b>
     </td>
     <td align="center">
-      <img src="https://cdn.nowly.me/presences/soundcloud/assets/logo.png" width="48" height="48" alt="SoundCloud"><br>
-      <b>SoundCloud</b>
+      <img src="https://cdn.nowly.me/presences/senscritique/assets/logo.png" width="48" height="48" alt="SensCritique"><br>
+      <b>SensCritique</b>
     </td>
   </tr>
   <tr>
+    <td align="center">
+      <img src="https://cdn.nowly.me/presences/soundcloud/assets/logo.png" width="48" height="48" alt="SoundCloud"><br>
+      <b>SoundCloud</b>
+    </td>
     <td align="center">
       <img src="https://cdn.nowly.me/presences/spotify/assets/logo.png" width="48" height="48" alt="Spotify"><br>
       <b>Spotify</b>
@@ -199,12 +203,12 @@ This repository contains the website-specific presence definitions used by [Nowl
       <img src="https://cdn.nowly.me/presences/suno/assets/logo.png" width="48" height="48" alt="Suno"><br>
       <b>Suno</b>
     </td>
+  </tr>
+  <tr>
     <td align="center">
       <img src="https://cdn.nowly.me/presences/threads/assets/logo.png" width="48" height="48" alt="Threads"><br>
       <b>Threads</b>
     </td>
-  </tr>
-  <tr>
     <td align="center">
       <img src="https://cdn.nowly.me/presences/tidal/assets/logo.png" width="48" height="48" alt="Tidal"><br>
       <b>Tidal</b>
@@ -221,12 +225,12 @@ This repository contains the website-specific presence definitions used by [Nowl
       <img src="https://cdn.nowly.me/presences/vibe/assets/logo.png" width="48" height="48" alt="Vibe (Le Chat)"><br>
       <b>Vibe (Le Chat)</b>
     </td>
+  </tr>
+  <tr>
     <td align="center">
       <img src="https://cdn.nowly.me/presences/webtoon/assets/logo.png" width="48" height="48" alt="WEBTOON"><br>
       <b>WEBTOON</b>
     </td>
-  </tr>
-  <tr>
     <td align="center">
       <img src="https://cdn.nowly.me/presences/wikipedia/assets/logo.png" width="48" height="48" alt="Wikipedia"><br>
       <b>Wikipedia</b>
@@ -242,6 +246,12 @@ This repository contains the website-specific presence definitions used by [Nowl
     <td align="center">
       <img src="https://cdn.nowly.me/presences/youtube-music/assets/logo.png" width="48" height="48" alt="YouTube Music"><br>
       <b>YouTube Music</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://cdn.nowly.me/presences/小红书-rednote/assets/logo.png" width="48" height="48" alt="小红书 rednote"><br>
+      <b>小红书 rednote</b>
     </td>
   </tr>
 </table>
