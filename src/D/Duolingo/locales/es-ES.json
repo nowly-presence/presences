@@ -1,0 +1,18 @@
+{
+  "pageLearnDetails": "Explora Duolingo",
+  "pageLearnState": "Descubre nuevos idiomas",
+  "pageLeconDetails": "Aprende un idioma en Duolingo",
+  "pageLeconState": "Lección en curso",
+  "testDetails": "Hace una prueba en Duolingo",
+  "testState": "Evaluación del conocimiento",
+  "classementDetails": "Explora Duolingo",
+  "classementState": "Consulta la ranking Duolingo",
+  "quetesDetails": "Explora Duolingo",
+  "quetesState": "Echa un vistazo a sus misiones",
+  "boutiqueDetails": "Explora Duolingo",
+  "boutiqueState": "Resumen de la tienda",
+  "profilDetails": "Explora Duolingo",
+  "profilState": "Visita el perfil de {id}",
+  "parametresDetails": "Explora Duolingo",
+  "parametresState": "Configuración de navegación"
+}

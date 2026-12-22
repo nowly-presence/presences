@@ -1,0 +1,117 @@
+{
+  "name": "Duolingo",
+  "author": {
+    "name": "KiMi",
+    "discord": "558793081663782913"
+  },
+  "url": [
+    "duolingo.com"
+  ],
+  "color": "#58cc02",
+  "category": "learning",
+  "description": {
+    "fr-FR": "Affichez votre activité d’apprentissage sur Duolingo directement sur Discord.",
+    "en-US": "View your learning activity on Duolingo directly on Discord.",
+    "es-ES": "Consulta tu actividad de aprendizaje en Duolingo directamente en Discord.",
+    "de-DE": "Sehen Sie Ihre Lernaktivität direkt auf Duolingo auf Discord.",
+    "pt-BR": "Veja sua atividade de aprendizado no Duolingo diretamente no Discord.",
+    "pl-PL": "Przeglądaj swoją aktywność edukacyjną na Duolingo bezpośrednio na Discord.",
+    "ja-JP": "DiscordDuolingo 上で学習活動を直接確認できます。",
+    "ko-KR": "Discord에서 Duolingo에서 학습 활동을 직접 확인하세요.",
+    "tr-TR": "Öğrenme etkinliğinizi doğrudan Duolingo Discord'de görüntüleyin.",
+    "ms-MY": "Lihat aktiviti pembelajaran anda di Duolingo terus di Discord.",
+    "el-GR": "Δείτε τη μαθησιακή σας δραστηριότητα στο Duolingo απευθείας στο Discord."
+  },
+  "longDescription": {
+    "fr-FR": "Cette présence permet d'afficher votre activité sur Duolingo, notamment la langue étudiée et, lorsque les informations sont disponibles, la leçon ou l'exercice en cours. L'objectif est de permettre à vos amis de découvrir ce que vous apprenez, tout en donnant un peu plus de vie à votre profil Discord.",
+    "en-US": "This presence allows you to display your activity on Duolingo, including the language studied and, when information is available, the lesson or exercise in progress. The goal is to allow your friends to discover what you are learning, while bringing a bit more life to your Discordprofile.",
+    "es-ES": "Esta presencia te permite mostrar tu actividad en Duolingo, incluyendo el idioma estudiado y, cuando hay información disponible, la lección o ejercicio en curso. El objetivo es permitir que tus amigos descubran lo que estás aprendiendo, aportando un poco más de vida a tu perfil Discord.",
+    "de-DE": "Diese Präsenz ermöglicht es dir, deine Aktivitäten auf Duolingoanzuzeigen, einschließlich der gelernten Sprache und, wenn Informationen verfügbar sind, der laufenden Lektion oder Übung. Das Ziel ist es, deinen Freunden zu ermöglichen, zu entdecken, was du lernst, und gleichzeitig deinem DiscordProfil etwas mehr Leben einzuhauchen.",
+    "pt-BR": "Essa presença permite que você exiba sua atividade no Duolingo, incluindo o idioma estudado e, quando informações estiverem disponíveis, a lição ou exercício em andamento. O objetivo é permitir que seus amigos descubram o que você está aprendendo, ao mesmo tempo em que traz um pouco mais de vida ao seu perfil Discord.",
+    "pl-PL": "Ta obecność pozwala pokazać Twoją aktywność na Duolingo, w tym język, którego się uczysz, a gdy dostępne są informacje, lekcję lub ćwiczenie w trakcie. Celem jest umożliwienie znajomym odkrywania tego, czego się uczysz, jednocześnie tchnąc trochę więcej życia w Twój Discordprofil.",
+    "ja-JP": "この機能により、学習した言語や、情報がある場合は進行中のレッスンや演習を含め、 Duolingoに自分の活動を表示できます。目標は、友人たちにあなたが学んでいることを知ってもらい、 Discordプロフィールにもう少し生き生きとした活気を加えることです。",
+    "ko-KR": "이 기능을 통해 학습한 언어와 정보가 있을 경우 진행 중인 수업이나 연습 내용을 Duolingo에 표시할 수 있습니다. 목표는 친구들이 당신이 배우는 내용을 발견할 수 있게 하면서, Discord프로필에 조금 더 생동감을 불어넣는 것입니다.",
+    "tr-TR": "Bu varlık, Duolingoüzerindeki etkinliğinizi göstermenize olanak tanır; öğrendiğiniz dil ve bilgi mevcutsa devam eden ders veya egzersiz dahil. Amaç, arkadaşlarınızın öğrendiklerinizi keşfetmesini sağlarken Discordprofilinize biraz daha hayat katmaktır.",
+    "ms-MY": "Kehadiran ini membolehkan anda memaparkan aktiviti anda di Duolingo, termasuk bahasa yang dipelajari dan, apabila maklumat tersedia, pelajaran atau latihan yang sedang berlangsung. Matlamatnya adalah untuk membolehkan rakan-rakan anda menemui apa yang anda pelajari, sambil menambah sedikit kehidupan pada profil Discordanda.",
+    "el-GR": "Αυτή η παρουσία σας επιτρέπει να προβάλλετε τη δραστηριότητά σας σε Duolingo, συμπεριλαμβανομένης της γλώσσας που μελετάτε και, όταν υπάρχουν διαθέσιμες πληροφορίες, του μαθήματος ή της άσκησης που βρίσκεται σε εξέλιξη. Ο στόχος είναι να επιτρέψετε στους φίλους σας να ανακαλύψουν τι μαθαίνετε, ενώ παράλληλα να δώσετε λίγη περισσότερη ζωντάνια στο προφίλ Discordσας."
+  },
+  "features": {
+    "fr-FR": [
+      "Affiche la langue actuellement étudiée sur Duolingo.",
+      "Détecte lorsqu'une leçon ou un exercice est en cours.",
+      "Affiche le cours et la section actuellement suivis.",
+      "Indique le temps passé sur la session d'apprentissage.",
+      "Détecte la fin d'une leçon et actualise votre activité Discord."
+    ],
+    "en-US": [
+      "Displays the language currently being studied on Duolingo.",
+      "Detects when a lesson or exercise is in progress.",
+      "Displays the course and section currently being followed.",
+      "Indicates the time spent on the learning session.",
+      "Detects the end of a lesson and refreshes your Discordactivity."
+    ],
+    "es-ES": [
+      "Muestra el idioma que se está estudiando actualmente en Duolingo.",
+      "Detecta cuándo una lección o ejercicio está en curso.",
+      "Muestra el curso y la sección que se están siguiendo actualmente.",
+      "Indica el tiempo dedicado a la sesión de aprendizaje.",
+      "Detecta el final de una lección y actualiza tu actividad Discord."
+    ],
+    "de-DE": [
+      "Zeigt die derzeit auf Duolingoerforschte Sprache an.",
+      "Erkennt, wann eine Lektion oder Übung läuft.",
+      "Zeigt den aktuell befolgten Kurs und Abschnitt an.",
+      "Gibt die für die Lernsitzung aufgewendete Zeit an.",
+      "Erkennt das Ende einer Lektion und aktualisiert deine DiscordAktivität."
+    ],
+    "pt-BR": [
+      "Exibe o idioma atualmente estudado no Duolingo.",
+      "Detecta quando uma aula ou exercício está em andamento.",
+      "Exibe o curso e a seção atualmente sendo seguida.",
+      "Indica o tempo gasto na sessão de aprendizagem.",
+      "Detecta o fim de uma lição e atualiza sua atividade Discord."
+    ],
+    "pl-PL": [
+      "Wyświetla język aktualnie nauczany na Duolingo.",
+      "Wykrywa, kiedy trwa lekcja lub ćwiczenie.",
+      "Wyświetla trasę i odcinek aktualnie pokonywany.",
+      "Wskazuje czas spędzony na sesji nauki.",
+      "Wykrywa zakończenie lekcji i odświeża Twoją aktywność Discord."
+    ],
+    "ja-JP": [
+      "現在 Duolingoで学習中の言語を表示します。",
+      "授業や演習が進行中かどうかを検出します。",
+      "現在進学中のコースとセクションを表示します。",
+      "学習セッションに費やした時間を示します。",
+      "レッスンの終了を検知し、 Discordアクティビティをリフレッシュします。"
+    ],
+    "ko-KR": [
+      "현재 Duolingo에서 학습 중인 언어를 표시합니다.",
+      "수업이나 연습이 진행 중인지 감지합니다.",
+      "현재 진행 중인 코스와 섹션을 표시합니다.",
+      "학습 세션에 소요된 시간을 나타냅니다.",
+      "수업 종료를 감지하고 Discord활동을 새로고침합니다."
+    ],
+    "tr-TR": [
+      "Duolingo'de şu anda incelenen dili gösterir.",
+      "Bir ders veya egzersizin devam ettiğini algılar.",
+      "Şu anda takip edilen rota ve bölümü gösterir.",
+      "Öğrenme oturumunda harcanan zamanı belirtir.",
+      "Bir dersin sonunu algılar ve Discordetkinliğinizi yeniler."
+    ],
+    "ms-MY": [
+      "Memaparkan bahasa yang sedang dikaji pada Duolingo.",
+      "Mengesan apabila pelajaran atau latihan sedang berlangsung.",
+      "Memaparkan laluan dan bahagian yang sedang diikuti.",
+      "Menunjukkan masa yang dihabiskan dalam sesi pembelajaran.",
+      "Mengesan tamat pelajaran dan menyegarkan aktiviti Discordanda."
+    ],
+    "el-GR": [
+      "Εμφανίζει τη γλώσσα που μελετάται αυτή τη στιγμή στο Duolingo.",
+      "Ανιχνεύει πότε ένα μάθημα ή άσκηση βρίσκεται σε εξέλιξη.",
+      "Εμφανίζει το μάθημα και την ενότητα που ακολουθείται αυτή τη στιγμή.",
+      "Δείχνει τον χρόνο που δαπανήθηκε στη συνεδρία μάθησης.",
+      "Ανιχνεύει το τέλος ενός μαθήματος και ανανεώνει τη Discordδραστηριότητά σας."
+    ]
+  }
+}
