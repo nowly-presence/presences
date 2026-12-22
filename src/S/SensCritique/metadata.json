@@ -1,0 +1,106 @@
+{
+  "name": "SensCritique",
+  "author": {
+    "name": "KiMi",
+    "discord": "558793081663782913"
+  },
+  "url": [
+    "senscritique.com"
+  ],
+  "color": "#1d1d1b",
+  "category": "other",
+  "description": {
+    "fr-FR": "Affiche sur Discord ce que vous parcourez sur SensCritique",
+    "en-US": "Shows on Discord what you browse on SensCritique: works, reviews, lists and profiles.",
+    "es-ES": "Muestra en Discord lo que consultas en SensCritique: obras, reseñas, listas y perfiles.",
+    "de-DE": "Zeigt auf Discord, was du auf SensCritique ansiehst: Werke, Kritiken, Listen und Profile.",
+    "pt-BR": "Mostra no Discord o que você consulta no SensCritique: obras, críticas, listas e perfis.",
+    "pl-PL": "Pokazuje na Discordzie, co przeglądasz w SensCritique: dzieła, recenzje, listy i profile.",
+    "ja-JP": "SensCritiqueで閲覧中の作品、レビュー、リスト、プロフィールをDiscordに表示します。",
+    "ko-KR": "SensCritique에서 보고 있는 작품, 리뷰, 리스트, 프로필을 Discord에 표시합니다.",
+    "tr-TR": "SensCritique'te baktığınız eserleri, eleştirileri, listeleri ve profilleri Discord'da gösterir.",
+    "ms-MY": "Memaparkan di Discord apa yang anda lihat di SensCritique: karya, ulasan, senarai dan profil.",
+    "el-GR": "Εμφανίζει στο Discord ό,τι βλέπεις στο SensCritique: έργα, κριτικές, λίστες και προφίλ."
+  },
+  "longDescription": {
+    "fr-FR": "Cette presence indique que vous naviguez sur SensCritique et adapte sa seconde ligne à la page visitée : titre du film, de la série, du jeu vidéo, du livre, de la BD ou de l'album, critique lue, liste consultée, recherche ou profil d'un membre.",
+    "en-US": "This presence shows that you are browsing SensCritique and adapts its second line to the page you visit: the film, series, video game, book, comic or album title, the review you read, the list you view, your search or a member profile.",
+    "es-ES": "Muestra en tu perfil de Discord lo que consultas en SensCritique: la película, serie, videojuego, libro, cómic o álbum que estás viendo, con su portada como imagen grande. También cubre reseñas, listas, rankings y perfiles de miembros, con su avatar cuando está disponible. El logotipo de SensCritique aparece como imagen pequeña.",
+    "de-DE": "Zeigt in deinem Discord-Profil, was du auf SensCritique ansiehst: den Film, die Serie, das Videospiel, das Buch, den Comic oder das Album, mit dem Cover als großem Bild. Auch Kritiken, Listen, Rankings und Mitgliederprofile werden erfasst, mit dem Avatar, sofern verfügbar. Das SensCritique-Logo erscheint als kleines Bild.",
+    "pt-BR": "Mostra no seu perfil do Discord o que você consulta no SensCritique: o filme, série, videogame, livro, quadrinho ou álbum que está vendo, com a capa como imagem grande. Também cobre críticas, listas, rankings e perfis de membros, com o avatar quando disponível. O logotipo do SensCritique aparece como imagem pequena.",
+    "pl-PL": "Pokazuje w Twoim profilu Discord, co przeglądasz w SensCritique: film, serial, grę, książkę, komiks lub album, z okładką jako dużym obrazem. Obejmuje też recenzje, listy, rankingi i profile użytkowników z awatarem, gdy jest dostępny. Logo SensCritique pojawia się jako mały obraz.",
+    "ja-JP": "SensCritiqueで閲覧中の映画、シリーズ、ゲーム、本、コミック、アルバムを、ジャケットを大きな画像としてDiscordのプロフィールに表示します。レビュー、リスト、ランキング、メンバーのプロフィールにも対応し、可能な場合はアバターも表示します。SensCritiqueのロゴが小さな画像として表示されます。",
+    "ko-KR": "SensCritique에서 보고 있는 영화, 시리즈, 게임, 도서, 만화, 앨범을 표지를 큰 이미지로 해서 Discord 프로필에 표시합니다. 리뷰, 리스트, 랭킹, 회원 프로필도 지원하며, 가능한 경우 아바타도 표시합니다. SensCritique 로고가 작은 이미지로 표시됩니다.",
+    "tr-TR": "SensCritique'te baktığınız film, dizi, oyun, kitap, çizgi roman veya albümü, kapağı büyük görsel olarak Discord profilinizde gösterir. Eleştirileri, listeleri, sıralamaları ve üye profillerini de kapsar; mümkün olduğunda avatar da gösterilir. SensCritique logosu küçük görsel olarak görünür.",
+    "ms-MY": "Memaparkan pada profil Discord anda apa yang anda lihat di SensCritique: filem, siri, permainan, buku, komik atau album, dengan kulitnya sebagai imej besar. Ia juga merangkumi ulasan, senarai, kedudukan dan profil ahli, lengkap dengan avatar apabila tersedia. Logo SensCritique dipaparkan sebagai imej kecil.",
+    "el-GR": "Εμφανίζει στο προφίλ σου στο Discord ό,τι βλέπεις στο SensCritique: την ταινία, τη σειρά, το παιχνίδι, το βιβλίο, το κόμικ ή το άλμπουμ, με το εξώφυλλο ως μεγάλη εικόνα. Καλύπτει επίσης κριτικές, λίστες, κατατάξεις και προφίλ μελών, με το avatar όταν είναι διαθέσιμο. Το λογότυπο του SensCritique εμφανίζεται ως μικρή εικόνα."
+  },
+  "features": {
+    "fr-FR": [
+      "Affiche le titre de l'œuvre que vous consultez",
+      "Montre le profil et l'onglet d'un membre visité",
+      "Texte de repli cohérent si une donnée manque",
+      "Affiche la jaquette ou l'avatar de la page visitée"
+    ],
+    "en-US": [
+      "Shows the title of the work you are viewing",
+      "Shows the member profile and tab you visit",
+      "Falls back to a clear text when data is missing",
+      "Shows the cover or avatar of the page you visit"
+    ],
+    "es-ES": [
+      "Muestra el título de la obra que consultas",
+      "Indica la reseña o la lista que estás leyendo",
+      "Muestra el perfil y la pestaña de un miembro visitado",
+      "Texto alternativo coherente si falta algún dato"
+    ],
+    "de-DE": [
+      "Zeigt den Titel des Werks, das du ansiehst",
+      "Zeigt die Kritik oder Liste, die du gerade liest",
+      "Zeigt Profil und Tab eines besuchten Mitglieds",
+      "Passender Ersatztext, wenn eine Angabe fehlt"
+    ],
+    "pt-BR": [
+      "Mostra o título da obra que você consulta",
+      "Indica a crítica ou a lista que você está lendo",
+      "Mostra o perfil e a aba de um membro visitado",
+      "Texto alternativo coerente se faltar algum dado"
+    ],
+    "pl-PL": [
+      "Pokazuje tytuł dzieła, które przeglądasz",
+      "Wskazuje recenzję lub listę, którą czytasz",
+      "Pokazuje profil i zakładkę odwiedzanego użytkownika",
+      "Spójny tekst zastępczy, gdy brakuje danych"
+    ],
+    "ja-JP": [
+      "閲覧中の作品のタイトルを表示します",
+      "読んでいるレビューやリストを表示します",
+      "訪問中のメンバーのプロフィールとタブを表示します",
+      "データがない場合も自然な代替テキストを表示します"
+    ],
+    "ko-KR": [
+      "보고 있는 작품의 제목을 표시합니다",
+      "읽고 있는 리뷰나 리스트를 표시합니다",
+      "방문한 회원의 프로필과 탭을 표시합니다",
+      "정보가 없을 때도 자연스러운 대체 문구를 표시합니다"
+    ],
+    "tr-TR": [
+      "Baktığınız eserin başlığını gösterir",
+      "Okuduğunuz eleştiriyi veya listeyi gösterir",
+      "Ziyaret edilen üyenin profilini ve sekmesini gösterir",
+      "Veri eksikse tutarlı bir yedek metin gösterir"
+    ],
+    "ms-MY": [
+      "Memaparkan tajuk karya yang anda lihat",
+      "Menunjukkan ulasan atau senarai yang anda baca",
+      "Memaparkan profil dan tab ahli yang dilawati",
+      "Teks gantian yang konsisten jika data tiada"
+    ],
+    "el-GR": [
+      "Εμφανίζει τον τίτλο του έργου που βλέπεις",
+      "Δείχνει την κριτική ή τη λίστα που διαβάζεις",
+      "Εμφανίζει το προφίλ και την καρτέλα ενός μέλους",
+      "Συνεπές εναλλακτικό κείμενο αν λείπει κάποιο στοιχείο"
+    ]
+  }
+}
