@@ -1,0 +1,142 @@
+{
+  "name": "FACEIT",
+  "author": {
+    "name": "zzuluu"
+  },
+  "url": [
+    "faceit.com",
+    "www.faceit.com"
+  ],
+  "regExp": "^https?://(www\\.)?faceit\\.com/",
+  "world": "main",
+  "color": "#FF5500",
+  "category": "gaming",
+  "description": {
+    "en-US": "Show your FACEIT section, queue, match room and live matches.",
+    "fr-FR": "Affichez votre section, file d'attente, salle de match et parties FACEIT.",
+    "es-ES": "Muestra tu sección, cola, sala de partida y partidas de FACEIT."
+  },
+  "longDescription": {
+    "en-US": "FACEIT is a competitive gaming platform. This presence shows which section of the site you are on (queues with region, stats, clubs, tournaments, etc.) as well as when you are queuing, checking in, voting, connecting or playing.",
+    "fr-FR": "FACEIT est une plateforme de jeu compétitif. Cette présence indique la section du site consultée ainsi que la file d'attente, la confirmation, les votes, la connexion et la partie.",
+    "es-ES": "FACEIT es una plataforma de juego competitivo. Esta presencia muestra en qué sección del sitio estás así como la cola, la confirmación, los votos, la conexión y la partida."
+  },
+  "features": {
+    "en-US": [
+      "Current website section (queue region, stats, clubs, tournaments, etc.)",
+      "Queue timer and active queue details",
+      "Match check-in, veto and server setup",
+      "Live match with map and score"
+    ],
+    "fr-FR": [
+      "Section actuelle du site (file, stats, clubs, tournois, etc.)",
+      "Chronomètre de file et détails",
+      "Confirmation, veto et serveur",
+      "Partie en cours avec la carte et le score"
+    ],
+    "es-ES": [
+      "Sección actual del sitio (cola, estadísticas, clubes, torneos, etc.)",
+      "Cronómetro de cola y detalles",
+      "Confirmación, veto y servidor",
+      "Partida en curso con el mapa y el marcador"
+    ]
+  },
+  "locales": {
+    "en-US": {
+      "browsing": "Browsing FACEIT",
+      "home": "On Home",
+      "browsingQueue": "Browsing queue",
+      "queuing": "In queue",
+      "searching": "Looking for a match",
+      "matchFound": "Match found",
+      "checkIn": "Accepting the match",
+      "voting": "Map and server veto",
+      "configuring": "Setting up the server",
+      "ready": "Connecting to the server",
+      "ongoing": "Playing a match",
+      "finished": "Match finished",
+      "viewingStats": "Viewing stats",
+      "viewingProfile": "Viewing profile",
+      "viewingMatchRoom": "Viewing match room",
+      "browsingClub": "Browsing club",
+      "browsingClubs": "Browsing clubs",
+      "browsingTournaments": "Browsing tournaments",
+      "browsingLeague": "Browsing league",
+      "browsingParty": "In party lobby",
+      "viewingTeam": "Viewing team",
+      "viewingLeaderboard": "Viewing leaderboards",
+      "browsingMissions": "Browsing missions",
+      "browsingShop": "Browsing shop",
+      "viewingHighlights": "Watching highlights",
+      "viewingTrack": "Viewing FACEIT Track",
+      "inSettings": "In settings",
+      "checkingNotifications": "Checking notifications",
+      "searchingSite": "Searching FACEIT",
+      "openRoom": "Match room"
+    },
+    "fr-FR": {
+      "browsing": "Navigue sur FACEIT",
+      "home": "Sur l'accueil",
+      "browsingQueue": "Consulte la file",
+      "queuing": "En file d'attente",
+      "searching": "Recherche d'une partie",
+      "matchFound": "Partie trouvée",
+      "checkIn": "Confirmation de la partie",
+      "voting": "Veto carte et serveur",
+      "configuring": "Préparation du serveur",
+      "ready": "Connexion au serveur",
+      "ongoing": "En pleine partie",
+      "finished": "Partie terminée",
+      "viewingStats": "Consulte les stats",
+      "viewingProfile": "Consulte un profil",
+      "viewingMatchRoom": "Consulte une salle de match",
+      "browsingClub": "Consulte un club",
+      "browsingClubs": "Parcourt les clubs",
+      "browsingTournaments": "Parcourt les tournois",
+      "browsingLeague": "Parcourt la ligue",
+      "browsingParty": "Dans le salon du groupe",
+      "viewingTeam": "Consulte une équipe",
+      "viewingLeaderboard": "Consulte le classement",
+      "browsingMissions": "Parcourt les missions",
+      "browsingShop": "Parcourt la boutique",
+      "viewingHighlights": "Regarde des highlights",
+      "viewingTrack": "Consulte FACEIT Track",
+      "inSettings": "Dans les paramètres",
+      "checkingNotifications": "Consulte les notifications",
+      "searchingSite": "Recherche sur FACEIT",
+      "openRoom": "Salle de match"
+    },
+    "es-ES": {
+      "browsing": "Navegando por FACEIT",
+      "home": "En inicio",
+      "browsingQueue": "Viendo la cola",
+      "queuing": "En cola",
+      "searching": "Buscando partida",
+      "matchFound": "Partida encontrada",
+      "checkIn": "Aceptando la partida",
+      "voting": "Veto de mapa y servidor",
+      "configuring": "Preparando el servidor",
+      "ready": "Conectando al servidor",
+      "ongoing": "Jugando una partida",
+      "finished": "Partida terminada",
+      "viewingStats": "Viendo estadísticas",
+      "viewingProfile": "Viendo perfil",
+      "viewingMatchRoom": "Viendo sala de partida",
+      "browsingClub": "Viendo un club",
+      "browsingClubs": "Explorando clubes",
+      "browsingTournaments": "Explorando torneos",
+      "browsingLeague": "Explorando liga",
+      "browsingParty": "En sala de grupo",
+      "viewingTeam": "Viendo equipo",
+      "viewingLeaderboard": "Viendo clasificación",
+      "browsingMissions": "Explorando misiones",
+      "browsingShop": "Explorando la tienda",
+      "viewingHighlights": "Viendo highlights",
+      "viewingTrack": "Viendo FACEIT Track",
+      "inSettings": "En ajustes",
+      "checkingNotifications": "Revisando notificaciones",
+      "searchingSite": "Buscando en FACEIT",
+      "openRoom": "Sala de partida"
+    }
+  }
+}
