@@ -5,6 +5,9 @@ const presence = new Presence()
 let currentPath = ""
 let pageStartedAt = Math.floor(Date.now() / 1000)
 
+const readText = (selector: string): string | undefined =>
+  document.querySelector(selector)?.textContent?.replace(/\s+/g, " ").trim() || undefined
+
 const readAddressSegment = (index: number): string | undefined => {
   const value = window.location.pathname.split("/").filter(Boolean)[index - 1]
   if (!value) return undefined
@@ -15,6 +18,14 @@ const readAddressSegment = (index: number): string | undefined => {
   }
 }
 
+const textStepRemovePrefix = (value: string | undefined, text: string): string | undefined =>
+  value?.startsWith(text) ? value.slice(text.length).trim() || undefined : value
+
+const textStepRemoveSuffix = (value: string | undefined, text: string): string | undefined =>
+  value?.endsWith(text) ? value.slice(0, value.length - text.length).trim() || undefined : value
+
+const textStepFallback = (value: string | undefined, text: string): string | undefined => value || text
+
 presence.on("UpdateData", async () => {
   const strings = await presence.getStrings<typeof baseStrings>()
   const { pathname } = window.location
@@ -23,23 +34,10 @@ presence.on("UpdateData", async () => {
     pageStartedAt = Math.floor(Date.now() / 1000)
   }
 
-  if (pathname.startsWith("/learn")) {
+  if (new RegExp("^/learn(/.*)?$", "i").test(pathname)) {
     const data: PresenceData = {
-      details: strings.pageLearnDetails,
-      state: strings.pageLearnState,
-      largeImageKey: Assets.Logo,
-      largeImageText: "Duolingo",
-      type: PresenceType.Watching,
-    }
-    data.startTimestamp = pageStartedAt
-    await presence.setActivity(data)
-    return
-  }
-
-  if (pathname.startsWith("/lesson")) {
-    const data: PresenceData = {
-      details: strings.pageLeconDetails,
-      state: strings.pageLeconState,
+      details: strings.parcoursDetails,
+      state: strings.parcoursState,
       largeImageKey: Assets.Logo,
       largeImageText: "Duolingo",
       type: PresenceType.Watching,
@@ -51,8 +49,8 @@ presence.on("UpdateData", async () => {
 
   if (new RegExp("^/lesson/unit/[^/]+/[^/]+/?$", "i").test(pathname)) {
     const data: PresenceData = {
-      details: strings.testDetails,
-      state: strings.testState,
+      details: strings.testDUniteDetails,
+      state: strings.testDUniteState,
       largeImageKey: Assets.Logo,
       largeImageText: "Duolingo",
       type: PresenceType.Watching,
@@ -62,7 +60,23 @@ presence.on("UpdateData", async () => {
     return
   }
 
-  if (pathname.startsWith("/leaderboard")) {
+  if (new RegExp("^/(lesson|practice)(/.*)?$", "i").test(pathname)) {
+    const titre = readText("title")
+    const cours = textStepRemovePrefix(titre, "Duolingo - ")
+    const langue = textStepRemoveSuffix(cours, " avec des leçons efficaces")
+    const data: PresenceData = {
+      details: strings.leconEtExercicesDetails,
+      state: presence.formatString(strings.leconEtExercicesState, { langue: langue ?? "" }),
+      largeImageKey: Assets.Logo,
+      largeImageText: "Duolingo",
+      type: PresenceType.Watching,
+    }
+    data.startTimestamp = pageStartedAt
+    await presence.setActivity(data)
+    return
+  }
+
+  if (new RegExp("^/leaderboard(/.*)?$", "i").test(pathname)) {
     const data: PresenceData = {
       details: strings.classementDetails,
       state: strings.classementState,
@@ -75,10 +89,11 @@ presence.on("UpdateData", async () => {
     return
   }
 
-  if (pathname.startsWith("/quests")) {
+  if (new RegExp("^/quests(/.*)?$", "i").test(pathname)) {
+    const serie = readText("span[data-test=\"streak-stat\"]")
     const data: PresenceData = {
       details: strings.quetesDetails,
-      state: strings.quetesState,
+      state: presence.formatString(strings.quetesState, { serie: serie ?? "" }),
       largeImageKey: Assets.Logo,
       largeImageText: "Duolingo",
       type: PresenceType.Watching,
@@ -88,10 +103,11 @@ presence.on("UpdateData", async () => {
     return
   }
 
-  if (pathname.startsWith("/shop")) {
+  if (new RegExp("^/shop(/.*)?$", "i").test(pathname)) {
+    const gemmes = readText("span[data-test=\"lingot-stat\"]")
     const data: PresenceData = {
       details: strings.boutiqueDetails,
-      state: strings.boutiqueState,
+      state: presence.formatString(strings.boutiqueState, { gemmes: gemmes ?? "" }),
       largeImageKey: Assets.Logo,
       largeImageText: "Duolingo",
       type: PresenceType.Watching,
@@ -102,10 +118,10 @@ presence.on("UpdateData", async () => {
   }
 
   if (new RegExp("^/profile/[^/]+/?$", "i").test(pathname)) {
-    const id = readAddressSegment(2)
+    const pseudo = readAddressSegment(2)
     const data: PresenceData = {
       details: strings.profilDetails,
-      state: presence.formatString(strings.profilState, { id: id ?? "" }),
+      state: presence.formatString(strings.profilState, { pseudo: pseudo ?? "" }),
       largeImageKey: Assets.Logo,
       largeImageText: "Duolingo",
       type: PresenceType.Watching,
@@ -115,10 +131,40 @@ presence.on("UpdateData", async () => {
     return
   }
 
-  if (new RegExp("^/settings/[^/]+/?$", "i").test(pathname)) {
+  if (new RegExp("^/profile/[^/]+/achievements/?$", "i").test(pathname)) {
+    const pseudo = readAddressSegment(2)
+    const data: PresenceData = {
+      details: strings.succesDetails,
+      state: presence.formatString(strings.succesState, { pseudo: pseudo ?? "" }),
+      largeImageKey: Assets.Logo,
+      largeImageText: "Duolingo",
+      type: PresenceType.Watching,
+    }
+    data.startTimestamp = pageStartedAt
+    await presence.setActivity(data)
+    return
+  }
+
+  if (new RegExp("^/profile/[^/]+/.+$", "i").test(pathname)) {
+    const pseudo = readAddressSegment(2)
+    const data: PresenceData = {
+      details: strings.abonnementsEtSousPagesDetails,
+      state: presence.formatString(strings.abonnementsEtSousPagesState, { pseudo: pseudo ?? "" }),
+      largeImageKey: Assets.Logo,
+      largeImageText: "Duolingo",
+      type: PresenceType.Watching,
+    }
+    data.startTimestamp = pageStartedAt
+    await presence.setActivity(data)
+    return
+  }
+
+  if (new RegExp("^/settings(/.*)?$", "i").test(pathname)) {
+    const rubrique = readText("h1")
+    const section = textStepFallback(rubrique, "Réglages du compte")
     const data: PresenceData = {
       details: strings.parametresDetails,
-      state: strings.parametresState,
+      state: presence.formatString(strings.parametresState, { section: section ?? "" }),
       largeImageKey: Assets.Logo,
       largeImageText: "Duolingo",
       type: PresenceType.Watching,
