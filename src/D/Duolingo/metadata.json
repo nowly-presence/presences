@@ -37,81 +37,81 @@
   },
   "features": {
     "fr-FR": [
-      "Affiche la langue actuellement étudiée sur Duolingo.",
-      "Détecte lorsqu'une leçon ou un exercice est en cours.",
-      "Affiche le cours et la section actuellement suivis.",
-      "Indique le temps passé sur la session d'apprentissage.",
-      "Détecte la fin d'une leçon et actualise votre activité Discord."
+      "Affiche la langue que vous apprenez pendant vos leçons.",
+      "Indique quand vous faites une leçon, un exercice ou un test d'unité.",
+      "Affiche la page de Duolingo que vous consultez.",
+      "Affiche le temps écoulé pendant votre activité sur Duolingo.",
+      "Affiche votre série de jours et vos gemmes."
     ],
     "en-US": [
-      "Displays the language currently being studied on Duolingo.",
-      "Detects when a lesson or exercise is in progress.",
-      "Displays the course and section currently being followed.",
-      "Indicates the time spent on the learning session.",
-      "Detects the end of a lesson and refreshes your Discordactivity."
+      "Displays the language you are learning during your lessons.",
+      "Indicates when you are doing a lesson, exercise, or unit test.",
+      "Displays the Duolingo page you are viewing.",
+      "Displays the elapsed time during your activity on Duolingo.",
+      "Displays your day series and gems."
     ],
     "es-ES": [
-      "Muestra el idioma que se está estudiando actualmente en Duolingo.",
-      "Detecta cuándo una lección o ejercicio está en curso.",
-      "Muestra el curso y la sección que se están siguiendo actualmente.",
-      "Indica el tiempo dedicado a la sesión de aprendizaje.",
-      "Detecta el final de una lección y actualiza tu actividad Discord."
+      "Muestra el idioma que estás aprendiendo durante tus clases.",
+      "Indica cuándo estás haciendo una lección, ejercicio o prueba unitaria.",
+      "Muestra la página Duolingo que estás visualizando.",
+      "Muestra el tiempo transcurrido durante tu actividad en Duolingo.",
+      "Muestra tu serie y joyas de tu día."
     ],
     "de-DE": [
-      "Zeigt die derzeit auf Duolingoerforschte Sprache an.",
-      "Erkennt, wann eine Lektion oder Übung läuft.",
-      "Zeigt den aktuell befolgten Kurs und Abschnitt an.",
-      "Gibt die für die Lernsitzung aufgewendete Zeit an.",
-      "Erkennt das Ende einer Lektion und aktualisiert deine DiscordAktivität."
+      "Zeigt die Sprache an, die Sie während Ihres Unterrichts lernen.",
+      "Zeigt an, wann Sie eine Lektion, Übung oder einen Einheitstest durchführen.",
+      "Zeigt die Duolingo Seite an, die Sie aufrufen.",
+      "Zeigt die vergangene Zeit während Ihrer Aktivität auf Duolingoan.",
+      "Zeigt deine Tagesserie und Edelsteine."
     ],
     "pt-BR": [
-      "Exibe o idioma atualmente estudado no Duolingo.",
-      "Detecta quando uma aula ou exercício está em andamento.",
-      "Exibe o curso e a seção atualmente sendo seguida.",
-      "Indica o tempo gasto na sessão de aprendizagem.",
-      "Detecta o fim de uma lição e atualiza sua atividade Discord."
+      "Exibe o idioma que você está aprendendo durante suas aulas.",
+      "Indica quando você está fazendo uma aula, exercício ou teste unitário.",
+      "Exibe a página Duolingo que você está visualizando.",
+      "Exibe o tempo decorrido durante sua atividade em Duolingo.",
+      "Exibe suas séries e pérolas do seu dia."
     ],
     "pl-PL": [
-      "Wyświetla język aktualnie nauczany na Duolingo.",
-      "Wykrywa, kiedy trwa lekcja lub ćwiczenie.",
-      "Wyświetla trasę i odcinek aktualnie pokonywany.",
-      "Wskazuje czas spędzony na sesji nauki.",
-      "Wykrywa zakończenie lekcji i odświeża Twoją aktywność Discord."
+      "Wyświetla język, którego uczysz się podczas lekcji.",
+      "Wskazuje, kiedy wykonujesz lekcję, ćwiczenie lub test jednostkowy.",
+      "Wyświetla Duolingo stronę, którą przeglądasz.",
+      "Wyświetla upływ czasu podczas aktywności na Duolingo.",
+      "Prezentuje twoje serie i perełki na dzień."
     ],
     "ja-JP": [
-      "現在 Duolingoで学習中の言語を表示します。",
-      "授業や演習が進行中かどうかを検出します。",
-      "現在進学中のコースとセクションを表示します。",
-      "学習セッションに費やした時間を示します。",
-      "レッスンの終了を検知し、 Discordアクティビティをリフレッシュします。"
+      "授業中に学習している言語を表示します。",
+      "レッスン、演習、または単元テストを行っている時を示します。",
+      "現在表示している Duolingo ページを表示します。",
+      "Duolingoでの活動期間中の経過時間を表示します。",
+      "日数シリーズや宝石を表示します。"
     ],
     "ko-KR": [
-      "현재 Duolingo에서 학습 중인 언어를 표시합니다.",
-      "수업이나 연습이 진행 중인지 감지합니다.",
-      "현재 진행 중인 코스와 섹션을 표시합니다.",
-      "학습 세션에 소요된 시간을 나타냅니다.",
-      "수업 종료를 감지하고 Discord활동을 새로고침합니다."
+      "수업 중에 배우고 있는 언어를 표시합니다.",
+      "수업, 연습 또는 단위 테스트를 진행 중임을 나타냅니다.",
+      "현재 보고 있는 Duolingo 페이지를 표시합니다.",
+      "Duolingo에서 활동하는 동안 경과한 시간을 표시합니다.",
+      "하루 연속 날짜와 보석 같은 모습을 보여줍니다."
     ],
     "tr-TR": [
-      "Duolingo'de şu anda incelenen dili gösterir.",
-      "Bir ders veya egzersizin devam ettiğini algılar.",
-      "Şu anda takip edilen rota ve bölümü gösterir.",
-      "Öğrenme oturumunda harcanan zamanı belirtir.",
-      "Bir dersin sonunu algılar ve Discordetkinliğinizi yeniler."
+      "Dersleriniz sırasında öğrendiğiniz dili gösterir.",
+      "Bir ders, egzersiz veya birim testi yaptığınızı belirtir.",
+      "Görüntülediğiniz Duolingo sayfayı gösterir.",
+      "Duolingo'daki etkinliğiniz sırasında geçen süreyi gösterir.",
+      "Gün serilerinizi ve mücevherlerinizi gösterir."
     ],
     "ms-MY": [
-      "Memaparkan bahasa yang sedang dikaji pada Duolingo.",
-      "Mengesan apabila pelajaran atau latihan sedang berlangsung.",
-      "Memaparkan laluan dan bahagian yang sedang diikuti.",
-      "Menunjukkan masa yang dihabiskan dalam sesi pembelajaran.",
-      "Mengesan tamat pelajaran dan menyegarkan aktiviti Discordanda."
+      "Memaparkan bahasa yang anda pelajari semasa pelajaran anda.",
+      "Menunjukkan bila anda sedang melakukan pelajaran, senaman, atau ujian unit.",
+      "Memaparkan halaman Duolingo yang anda lihat.",
+      "Memaparkan masa yang telah berlalu semasa aktiviti anda pada Duolingo.",
+      "Memaparkan siri hari dan permata anda."
     ],
     "el-GR": [
-      "Εμφανίζει τη γλώσσα που μελετάται αυτή τη στιγμή στο Duolingo.",
-      "Ανιχνεύει πότε ένα μάθημα ή άσκηση βρίσκεται σε εξέλιξη.",
-      "Εμφανίζει το μάθημα και την ενότητα που ακολουθείται αυτή τη στιγμή.",
-      "Δείχνει τον χρόνο που δαπανήθηκε στη συνεδρία μάθησης.",
-      "Ανιχνεύει το τέλος ενός μαθήματος και ανανεώνει τη Discordδραστηριότητά σας."
+      "Εμφανίζει τη γλώσσα που μαθαίνετε κατά τη διάρκεια των μαθημάτων σας.",
+      "Δείχνει πότε κάνετε μάθημα, άσκηση ή τεστ ενότητας.",
+      "Εμφανίζει τη σελίδα Duolingo που προβάλλετε.",
+      "Εμφανίζει τον χρόνο που έχει περάσει κατά τη διάρκεια της δραστηριότητάς σας στο",
+      "Εμφανίζει τη σειρά της ημέρας σας και τα πετράδια."
     ]
   }
 }
