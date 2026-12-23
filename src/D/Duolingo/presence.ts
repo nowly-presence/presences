@@ -76,6 +76,34 @@ presence.on("UpdateData", async () => {
     return
   }
 
+  if (new RegExp("^/characters(/.*)?$", "i").test(pathname)) {
+    const titre = readText("title")
+    const langue = textStepRemovePrefix(textStepRemovePrefix(textStepRemovePrefix(textStepRemoveSuffix(textStepRemovePrefix(titre, "Duolingo - "), " avec des leçons efficaces"), "Apprends l'"), "Apprends le "), "Apprends la ")
+    const data: PresenceData = {
+      details: strings.sonsEtCaracteresDetails,
+      state: presence.formatString(strings.sonsEtCaracteresState, { langue: langue ?? "" }),
+      largeImageKey: Assets.Logo,
+      largeImageText: "Duolingo",
+      type: PresenceType.Watching,
+    }
+    data.startTimestamp = pageStartedAt
+    await presence.setActivity(data)
+    return
+  }
+
+  if (new RegExp("^/courses(/.*)?$", "i").test(pathname)) {
+    const data: PresenceData = {
+      details: strings.choixDuCoursDetails,
+      state: strings.choixDuCoursState,
+      largeImageKey: Assets.Logo,
+      largeImageText: "Duolingo",
+      type: PresenceType.Watching,
+    }
+    data.startTimestamp = pageStartedAt
+    await presence.setActivity(data)
+    return
+  }
+
   if (new RegExp("^/leaderboard(/.*)?$", "i").test(pathname)) {
     const data: PresenceData = {
       details: strings.classementDetails,
