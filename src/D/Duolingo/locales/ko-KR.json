@@ -5,10 +5,12 @@
   "testDUniteState": "단위 테스트를 수행합니다",
   "leconEtExercicesDetails": "Duolingo에서 언어를 복습하세요",
   "leconEtExercicesState": "{langue}",
-  "sonsEtCaracteresDetails": "Duolingo 둘러보기",
-  "sonsEtCaracteresState": "{langue}에서 소리를 배우기",
   "choixDuCoursDetails": "Duolingo 둘러보기",
   "choixDuCoursState": "새로운 언어를 배우세요",
+  "entrainementDetails": "Duolingo 둘러보기",
+  "entrainementState": "구두 이해 연습",
+  "guidesDetails": "Duolingo 둘러보기",
+  "guidesState": "언어 가이드를 확인해 보세요",
   "classementDetails": "Duolingo 둘러보기",
   "classementState": "이번 주의 리그 시청",
   "quetesDetails": "Duolingo 둘러보기",
@@ -16,11 +18,11 @@
   "boutiqueDetails": "Duolingo 둘러보기",
   "boutiqueState": "샵 둘러보기: {gemmes} 보석",
   "profilDetails": "Duolingo 둘러보기",
-  "profilState": "다음 프로필을 방문하세요: {pseudo}",
+  "profilState": "{pseudo}의 프로필을 방문하세요",
   "succesDetails": "Duolingo 둘러보기",
   "succesState": "다음 히트작을 시청하세요: {pseudo}",
   "abonnementsEtSousPagesDetails": "Duolingo 둘러보기",
   "abonnementsEtSousPagesState": "{pseudo}의 프로필 보기",
   "parametresDetails": "Duolingo 둘러보기",
-  "parametresState": "설정에서> {section}"
+  "parametresState": "설정에서→ {section}"
 }

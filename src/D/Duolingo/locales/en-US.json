@@ -5,10 +5,12 @@
   "testDUniteState": "Performs a unit test",
   "leconEtExercicesDetails": "Review a language on Duolingo",
   "leconEtExercicesState": "{langue}",
-  "sonsEtCaracteresDetails": "Browse Duolingo",
-  "sonsEtCaracteresState": "Learn sounds in {langue}",
   "choixDuCoursDetails": "Browse Duolingo",
   "choixDuCoursState": "Choose a new language to learn",
+  "entrainementDetails": "Browse Duolingo",
+  "entrainementState": "Practice oral comprehension",
+  "guidesDetails": "Browse Duolingo",
+  "guidesState": "Check out the language guide",
   "classementDetails": "Browse Duolingo",
   "classementState": "Watch the league of the week",
   "quetesDetails": "Browse Duolingo",
@@ -16,11 +18,11 @@
   "boutiqueDetails": "Browse Duolingo",
   "boutiqueState": "Browse the shop: {gemmes} gems",
   "profilDetails": "Browse Duolingo",
-  "profilState": "Visit the profile of: {pseudo}",
+  "profilState": "Visit {pseudo}'s profile",
   "succesDetails": "Browse Duolingo",
   "succesState": "Watch the hits of: {pseudo}",
   "abonnementsEtSousPagesDetails": "Browse Duolingo",
   "abonnementsEtSousPagesState": "View {pseudo}'s profile",
   "parametresDetails": "Browse Duolingo",
-  "parametresState": "In the settings> {section}"
+  "parametresState": "In the settings→ {section}"
 }

@@ -1,0 +1,19 @@
+{
+  "accueilDetails": "Göz atın HowLongToBeat",
+  "forumDetails": "Göz atın HowLongToBeat",
+  "forumState": "Forumlarda gezin→ {titreForum}",
+  "statsDetails": "Göz atın HowLongToBeat",
+  "statsState": "İstatistikleri analiz edin",
+  "pageDeJeuxDetails": "Göz atın HowLongToBeat",
+  "pageDeJeuxState": "Bakınız {titre}",
+  "profilDetails": "Göz atın HowLongToBeat",
+  "profilState": "{pseudo} profilini görüntüle",
+  "challengeDuJourDetails": "Göz atın HowLongToBeat",
+  "challengeDuJourState": "Günün meydan okumasına göz atın",
+  "partagerDeProgressionDetails": "Göz atın HowLongToBeat",
+  "partagerDeProgressionState": "Kendi progress{titreJeux} paylaşın",
+  "anneeEnRevueDetails": "Göz atın HowLongToBeat",
+  "anneeEnRevueState": "Yılı {annee} izleyin",
+  "chatDetails": "Göz atın HowLongToBeat",
+  "chatState": "Sohbette toplulukla sohbet edin"
+}

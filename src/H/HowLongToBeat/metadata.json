@@ -1,0 +1,106 @@
+{
+  "name": "HowLongToBeat",
+  "author": {
+    "name": "KiMi",
+    "discord": "558793081663782913"
+  },
+  "url": [
+    "howlongtobeat.com"
+  ],
+  "color": "#1a1a1a",
+  "category": "gaming",
+  "description": {
+    "fr-FR": "Suivez vos jeux et partagez votre activité sur HowLongToBeat directement sur Discord !",
+    "en-US": "Follow your games and share your activity on HowLongToBeat directly on Discord !",
+    "es-ES": "¡Sigue tus partidas y comparte tu actividad en HowLongToBeat directamente en Discord !",
+    "de-DE": "Folge deinen Spielen und teile deine Aktivitäten auf HowLongToBeat direkt auf Discord !",
+    "pt-BR": "Acompanhe seus jogos e compartilhe sua atividade no HowLongToBeat diretamente no Discord !",
+    "pl-PL": "Śledź swoje gry i dziel się aktywnością na HowLongToBeat bezpośrednio na Discord !",
+    "ja-JP": "自分のゲームをフォローし、 HowLongToBeat で活動を共有して直接 Discord !",
+    "ko-KR": "게임을 팔로우하고 HowLongToBeat 에서 직접 활동을 공유하세요 Discord !",
+    "tr-TR": "Oyunlarınızı takip edin ve aktivitelerinizi doğrudan HowLongToBeat üzerinden Discord üzerinden paylaşın!",
+    "ms-MY": "Ikuti permainan anda dan kongsi aktiviti anda di HowLongToBeat secara langsung di Discord !",
+    "el-GR": "Ακολουθήστε τα παιχνίδια σας και μοιραστείτε τη δραστηριότητά σας στο HowLongToBeat απευθείας στο Discord !"
+  },
+  "longDescription": {
+    "fr-FR": "HowLongToBeat est une plateforme qui permet de découvrir la durée nécessaire pour terminer un jeu vidéo et de suivre sa progression. Cette présence vous permet de partager votre activité sur Discord, que vous consultiez la fiche d'un jeu, exploriez votre backlog ou compariez les différentes durées de complétion.",
+    "en-US": "HowLongToBeat is a platform that allows you to discover the time needed to complete a video game and track its progress. This presence allows you to share your activity on Discord, whether you are viewing a game's page, exploring your backlog, or comparing different completion times.",
+    "es-ES": "HowLongToBeat es una plataforma que te permite descubrir el tiempo necesario para completar un videojuego y seguir su progreso. Esta presencia te permite compartir tu actividad en Discord, ya sea que estés viendo la página de un juego, explorando tu lista pendiente o comparando diferentes tiempos de finalización.",
+    "de-DE": "HowLongToBeat ist eine Plattform, mit der Sie die benötigte Zeit zum Abschließen eines Videospiels herausfinden und dessen Fortschritt verfolgen können. Diese Präsenz ermöglicht es Ihnen, Ihre Aktivitäten auf Discordzu teilen – egal, ob Sie die Seite eines Spiels ansehen, Ihren Backlog durchstöbern oder verschiedene Abschlusszeiten vergleichen.",
+    "pt-BR": "HowLongToBeat é uma plataforma que permite descobrir o tempo necessário para completar um videogame e acompanhar seu progresso. Essa presença permite compartilhar sua atividade no Discord, seja visualizando a página de um jogo, explorando seu backlog ou comparando diferentes tempos de conclusão.",
+    "pl-PL": "HowLongToBeat to platforma, która pozwala odkryć czas potrzebny do ukończenia gry i śledzić jej postępy. Ta obecność pozwala dzielić się swoją aktywnością na Discord, niezależnie od tego, czy przeglądasz stronę gry, przeglądasz backlog, czy porównujesz różne czasy ukończenia.",
+    "ja-JP": "HowLongToBeat は、ビデオゲームをクリアするのに必要な時間を把握し、その進行状況を追跡できるプラットフォームです。この機能により、ゲームのページを見ているときも、未処理のログを閲覧しているときも、異なるクリア時間の比較をしているときも、 Discord上で自分の活動を共有することができます。",
+    "ko-KR": "HowLongToBeat 는 비디오 게임을 완료하는 데 필요한 시간을 확인하고 진행 상황을 추적할 수 있는 플랫폼입니다. 이 기능을 통해 게임 페이지를 보거나, 미개발 목록을 탐색하거나, 다양한 완료 시간을 비교할 때 Discord에서 활동을 공유할 수 있습니다.",
+    "tr-TR": "HowLongToBeat , bir video oyununu tamamlamak için gereken zamanı keşfetmenizi ve ilerlemesini takip etmenize olanak tanıyan bir platformdur. Bu varlık, ister bir oyunun sayfasını inceliyor olun, ister birikmiş listenizi inceleyin, ister farklı tamamlanma sürelerini karşılaştırın, etkinliğinizi Discordüzerinden paylaşmanıza olanak tanır.",
+    "ms-MY": "HowLongToBeat adalah platform yang membolehkan anda menemui masa yang diperlukan untuk menyiapkan permainan video dan menjejak kemajuannya. Kehadiran ini membolehkan anda berkongsi aktiviti anda di Discord, sama ada anda melihat halaman permainan, meneroka senarai anda, atau membandingkan masa penyelesaian yang berbeza.",
+    "el-GR": "HowLongToBeat είναι μια πλατφόρμα που σας επιτρέπει να ανακαλύψετε τον χρόνο που απαιτείται για να ολοκληρώσετε ένα βιντεοπαιχνίδι και να παρακολουθείτε την πρόοδό του. Αυτή η παρουσία σας επιτρέπει να μοιράζεστε τη δραστηριότητά σας στο Discord, είτε βλέπετε τη σελίδα ενός παιχνιδιού, είτε εξερευνάτε το backlog σας, είτε συγκρίνετε διαφορετικούς χρόνους ολοκλήρωσης."
+  },
+  "features": {
+    "fr-FR": [
+      "Affichage du jeu actuellement consulté.",
+      "Affichage de la jaquette du jeu.",
+      "Affichage des durées estimées pour terminer le jeu (Main Story)",
+      "Affiche les pages que vous consultez sur le site."
+    ],
+    "en-US": [
+      "Display of the currently viewed game.",
+      "Game cover display.",
+      "Displaying estimated time to complete the game (Main Story)",
+      "Displays the pages you view on the site."
+    ],
+    "es-ES": [
+      "Visualización del juego actualmente viéndose.",
+      "Exposición de portadas de juego.",
+      "Mostrando el tiempo estimado para completar el juego (Historia principal)",
+      "Muestra las páginas que visualizas en el sitio."
+    ],
+    "de-DE": [
+      "Anzeige des aktuell gesehenen Spiels.",
+      "Spielcover-Display.",
+      "Anzeige der geschätzten Zeit zum Abschließen des Spiels (Hauptgeschichte)",
+      "Zeigt die Seiten an, die Sie auf der Website aufrufen."
+    ],
+    "pt-BR": [
+      "Exibição do jogo atualmente visualizado.",
+      "Exposição de capas do jogo.",
+      "Exibindo o tempo estimado para completar o jogo (História Principal)",
+      "Exibe as páginas que você visualiza no site."
+    ],
+    "pl-PL": [
+      "Wyświetlanie aktualnie oglądanego meczu.",
+      "Wyświetlacz okładki gry.",
+      "Wyświetlanie szacowanego czasu ukończenia gry (główna fabuła)",
+      "Wyświetla strony, które przeglądasz na witrynie."
+    ],
+    "ja-JP": [
+      "現在視聴中の試合の表示。",
+      "ゲームカバーディスプレイ。",
+      "ゲームクリアまでの推定時間(メインストーリー)を表示",
+      "サイト上で閲覧するページを表示します。"
+    ],
+    "ko-KR": [
+      "현재 시청 중인 게임의 표시.",
+      "게임 커버 디스플레이.",
+      "게임 완료까지 예상 소요 시간 표시 (메인 스토리)",
+      "사이트에서 보는 페이지를 표시합니다."
+    ],
+    "tr-TR": [
+      "Şu anda izlenen oyunun görüntülenmesi.",
+      "Oyun kapağı sergisi.",
+      "Oyunu tamamlamak için tahmini sürenin gösterilmesi (Ana Hikaye)",
+      "Sitede görüntülediğiniz sayfaları gösterir."
+    ],
+    "ms-MY": [
+      "Paparan permainan yang sedang ditonton.",
+      "Paparan kulit permainan.",
+      "Memaparkan anggaran masa untuk menamatkan permainan (Cerita Utama)",
+      "Memaparkan halaman yang anda lihat di laman tersebut."
+    ],
+    "el-GR": [
+      "Εμφάνιση του τρέχοντος παιχνιδιού.",
+      "Εμφάνιση εξωφύλλου παιχνιδιού.",
+      "Εμφάνιση εκτιμώμενου χρόνου ολοκλήρωσης του παιχνιδιού (Κύρια Ιστορία)",
+      "Εμφανίζει τις σελίδες που προβάλλετε στον ιστότοπο."
+    ]
+  }
+}

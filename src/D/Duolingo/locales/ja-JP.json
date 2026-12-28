@@ -5,10 +5,12 @@
   "testDUniteState": "ユニットテストを実行します",
   "leconEtExercicesDetails": "Duolingoで言語を復習する",
   "leconEtExercicesState": "{langue}",
-  "sonsEtCaracteresDetails": "Duolingoを閲覧",
-  "sonsEtCaracteresState": "{langue}で音を覚える",
   "choixDuCoursDetails": "Duolingoを閲覧",
   "choixDuCoursState": "学ぶ新しい言語を選ぶ",
+  "entrainementDetails": "Duolingoを閲覧",
+  "entrainementState": "口頭理解の練習",
+  "guidesDetails": "Duolingoを閲覧",
+  "guidesState": "言語ガイドをご覧ください",
   "classementDetails": "Duolingoを閲覧",
   "classementState": "今週のリーグを観よう",
   "quetesDetails": "Duolingoを閲覧",
@@ -16,11 +18,11 @@
   "boutiqueDetails": "Duolingoを閲覧",
   "boutiqueState": "ショップをご覧ください: {gemmes} gems",
   "profilDetails": "Duolingoを閲覧",
-  "profilState": "プロフィールをご覧ください: {pseudo}",
+  "profilState": "{pseudo}のプロフィールをご覧ください",
   "succesDetails": "Duolingoを閲覧",
   "succesState": "以下のヒット動画をご覧ください: {pseudo}",
   "abonnementsEtSousPagesDetails": "Duolingoを閲覧",
   "abonnementsEtSousPagesState": "{pseudo}のプロフィールを見る",
   "parametresDetails": "Duolingoを閲覧",
-  "parametresState": "設定で> {section}"
+  "parametresState": "設定で→ {section}"
 }
