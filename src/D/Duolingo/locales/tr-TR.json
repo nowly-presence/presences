@@ -5,10 +5,12 @@
   "testDUniteState": "Birim testi yapar",
   "leconEtExercicesDetails": "Bir dili Duolingo üzerinden inceleyin",
   "leconEtExercicesState": "{langue}",
-  "sonsEtCaracteresDetails": "Göz atın Duolingo",
-  "sonsEtCaracteresState": "Sesleri {langue} öğrenin",
   "choixDuCoursDetails": "Göz atın Duolingo",
   "choixDuCoursState": "Öğrenmek için yeni bir dil seçin",
+  "entrainementDetails": "Göz atın Duolingo",
+  "entrainementState": "Sözlü anlama pratiği yapın",
+  "guidesDetails": "Göz atın Duolingo",
+  "guidesState": "Dil rehberine göz atın",
   "classementDetails": "Göz atın Duolingo",
   "classementState": "Haftanın ligini izleyin",
   "quetesDetails": "Göz atın Duolingo",
@@ -16,11 +18,11 @@
   "boutiqueDetails": "Göz atın Duolingo",
   "boutiqueState": "Mağazayı gezin: {gemmes} mücevherler",
   "profilDetails": "Göz atın Duolingo",
-  "profilState": "Profilini ziyaret edin: {pseudo}",
+  "profilState": "{pseudo}'nin profilini ziyaret edin",
   "succesDetails": "Göz atın Duolingo",
   "succesState": "Şuların hitlerini izleyin: {pseudo}",
   "abonnementsEtSousPagesDetails": "Göz atın Duolingo",
   "abonnementsEtSousPagesState": "{pseudo} profilini görüntüle",
   "parametresDetails": "Göz atın Duolingo",
-  "parametresState": "Ayarlarda> {section}"
+  "parametresState": "Ayarlarda→ {section}"
 }

@@ -5,10 +5,12 @@
   "testDUniteState": "Εκτελεί δοκιμή μονάδας",
   "leconEtExercicesDetails": "Ανασκόπηση γλώσσας στο Duolingo",
   "leconEtExercicesState": "{langue}",
-  "sonsEtCaracteresDetails": "Περιηγηθείτε Duolingo",
-  "sonsEtCaracteresState": "Μάθετε ήχους σε {langue}",
   "choixDuCoursDetails": "Περιηγηθείτε Duolingo",
   "choixDuCoursState": "Επιλέξτε μια νέα γλώσσα για να μάθετε",
+  "entrainementDetails": "Περιηγηθείτε Duolingo",
+  "entrainementState": "Εξασκηθείτε στην προφορική κατανόηση",
+  "guidesDetails": "Περιηγηθείτε Duolingo",
+  "guidesState": "Δείτε τον γλωσσικό οδηγό",
   "classementDetails": "Περιηγηθείτε Duolingo",
   "classementState": "Παρακολουθήστε τη λίγκα της εβδομάδας",
   "quetesDetails": "Περιηγηθείτε Duolingo",
@@ -16,11 +18,11 @@
   "boutiqueDetails": "Περιηγηθείτε Duolingo",
   "boutiqueState": "Περιηγηθείτε στο κατάστημα: {gemmes} gems",
   "profilDetails": "Περιηγηθείτε Duolingo",
-  "profilState": "Επισκεφθείτε το προφίλ του: {pseudo}",
+  "profilState": "Επισκεφθείτε το προφίλ του {pseudo}",
   "succesDetails": "Περιηγηθείτε Duolingo",
   "succesState": "Δείτε τις επιτυχίες του: {pseudo}",
   "abonnementsEtSousPagesDetails": "Περιηγηθείτε Duolingo",
   "abonnementsEtSousPagesState": "Δείτε το προφίλ του {pseudo}",
   "parametresDetails": "Περιηγηθείτε Duolingo",
-  "parametresState": "Στις ρυθμίσεις> {section}"
+  "parametresState": "Στις ρυθμίσεις→ {section}"
 }
