@@ -1,0 +1,19 @@
+{
+  "accueilDetails": "Layari HowLongToBeat",
+  "forumDetails": "Layari HowLongToBeat",
+  "forumState": "Layari forum→ {titreForum}",
+  "statsDetails": "Layari HowLongToBeat",
+  "statsState": "Analisis statistik",
+  "pageDeJeuxDetails": "Layari HowLongToBeat",
+  "pageDeJeuxState": "Lihat {titre}",
+  "profilDetails": "Layari HowLongToBeat",
+  "profilState": "Lihat profil {pseudo}",
+  "challengeDuJourDetails": "Layari HowLongToBeat",
+  "challengeDuJourState": "Lihat cabaran hari ini",
+  "partagerDeProgressionDetails": "Layari HowLongToBeat",
+  "partagerDeProgressionState": "Kongsi progress{titreJeux} anda",
+  "anneeEnRevueDetails": "Layari HowLongToBeat",
+  "anneeEnRevueState": "Perhatikan tahun di {annee}",
+  "chatDetails": "Layari HowLongToBeat",
+  "chatState": "Berbual dengan komuniti dalam chat"
+}

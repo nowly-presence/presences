@@ -1,0 +1,19 @@
+{
+  "accueilDetails": "HowLongToBeat 둘러보기",
+  "forumDetails": "HowLongToBeat 둘러보기",
+  "forumState": "포럼을 둘러보세요→ {titreForum}",
+  "statsDetails": "HowLongToBeat 둘러보기",
+  "statsState": "통계를 분석하세요",
+  "pageDeJeuxDetails": "HowLongToBeat 둘러보기",
+  "pageDeJeuxState": "{titre} 보기",
+  "profilDetails": "HowLongToBeat 둘러보기",
+  "profilState": "{pseudo}의 프로필 보기",
+  "challengeDuJourDetails": "HowLongToBeat 둘러보기",
+  "challengeDuJourState": "오늘의 챌린지를 확인해 보세요",
+  "partagerDeProgressionDetails": "HowLongToBeat 둘러보기",
+  "partagerDeProgressionState": "여러분의 progress{titreJeux} 공유해 주세요",
+  "anneeEnRevueDetails": "HowLongToBeat 둘러보기",
+  "anneeEnRevueState": "{annee} 속 연도를 지켜보세요",
+  "chatDetails": "HowLongToBeat 둘러보기",
+  "chatState": "채팅에서 커뮤니티와 채팅하세요"
+}
