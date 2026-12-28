@@ -1,0 +1,19 @@
+{
+  "accueilDetails": "HowLongToBeatを閲覧",
+  "forumDetails": "HowLongToBeatを閲覧",
+  "forumState": "フォーラムを見てみて→ {titreForum}",
+  "statsDetails": "HowLongToBeatを閲覧",
+  "statsState": "統計を分析する",
+  "pageDeJeuxDetails": "HowLongToBeatを閲覧",
+  "pageDeJeuxState": "{titre}をご覧ください",
+  "profilDetails": "HowLongToBeatを閲覧",
+  "profilState": "{pseudo}のプロフィールを見る",
+  "challengeDuJourDetails": "HowLongToBeatを閲覧",
+  "challengeDuJourState": "今日のチャレンジをチェックしてください",
+  "partagerDeProgressionDetails": "HowLongToBeatを閲覧",
+  "partagerDeProgressionState": "あなたのprogress{titreJeux}をシェアしてください",
+  "anneeEnRevueDetails": "HowLongToBeatを閲覧",
+  "anneeEnRevueState": "{annee}年を視聴する",
+  "chatDetails": "HowLongToBeatを閲覧",
+  "chatState": "チャット内でコミュニティとチャットする"
+}

@@ -1,0 +1,19 @@
+{
+  "accueilDetails": "Explorar HowLongToBeat",
+  "forumDetails": "Explorar HowLongToBeat",
+  "forumState": "Navega por los foros→ {titreForum}",
+  "statsDetails": "Explorar HowLongToBeat",
+  "statsState": "Analizar las estadísticas",
+  "pageDeJeuxDetails": "Explorar HowLongToBeat",
+  "pageDeJeuxState": "Véase {titre}",
+  "profilDetails": "Explorar HowLongToBeat",
+  "profilState": "Ver perfil de {pseudo}",
+  "challengeDuJourDetails": "Explorar HowLongToBeat",
+  "challengeDuJourState": "Echa un vistazo al reto del día",
+  "partagerDeProgressionDetails": "Explorar HowLongToBeat",
+  "partagerDeProgressionState": "Comparte tu progress {titreJeux}",
+  "anneeEnRevueDetails": "Explorar HowLongToBeat",
+  "anneeEnRevueState": "Mira el año en {annee}",
+  "chatDetails": "Explorar HowLongToBeat",
+  "chatState": "Chatea con la comunidad dentro del chat"
+}

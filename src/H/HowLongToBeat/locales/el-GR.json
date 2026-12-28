@@ -1,0 +1,19 @@
+{
+  "accueilDetails": "Περιηγηθείτε HowLongToBeat",
+  "forumDetails": "Περιηγηθείτε HowLongToBeat",
+  "forumState": "Περιηγηθείτε στα φόρουμ→ {titreForum}",
+  "statsDetails": "Περιηγηθείτε HowLongToBeat",
+  "statsState": "Αναλύστε τα στατιστικά",
+  "pageDeJeuxDetails": "Περιηγηθείτε HowLongToBeat",
+  "pageDeJeuxState": "Δείτε {titre}",
+  "profilDetails": "Περιηγηθείτε HowLongToBeat",
+  "profilState": "Δείτε το προφίλ του {pseudo}",
+  "challengeDuJourDetails": "Περιηγηθείτε HowLongToBeat",
+  "challengeDuJourState": "Δείτε την πρόκληση της ημέρας",
+  "partagerDeProgressionDetails": "Περιηγηθείτε HowLongToBeat",
+  "partagerDeProgressionState": "Μοιραστείτε progress {titreJeux}",
+  "anneeEnRevueDetails": "Περιηγηθείτε HowLongToBeat",
+  "anneeEnRevueState": "Παρακολουθήστε τη χρονιά με {annee}",
+  "chatDetails": "Περιηγηθείτε HowLongToBeat",
+  "chatState": "Συνομιλήστε με την κοινότητα στη συνομιλία"
+}
