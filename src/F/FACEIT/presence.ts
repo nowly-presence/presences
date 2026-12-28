@@ -52,15 +52,44 @@ const MATCH_PHASES: Record<string, MatchPhase> = {
 const GAME_NAMES: Record<string, string> = {
   cs2: "CS2",
   csgo: "CS:GO",
+  cs16: "CS 1.6",
   dota2: "Dota 2",
   lol: "League of Legends",
   valorant: "Valorant",
+  ow: "Overwatch",
   ow2: "Overwatch 2",
+  overwatch: "Overwatch",
+  overwatch2: "Overwatch 2",
   pubg: "PUBG",
   r6: "Rainbow Six",
+  rainbow_six: "Rainbow Six",
   apex: "Apex Legends",
   tf2: "TF2",
   rl: "Rocket League",
+  rocket_league: "Rocket League",
+  deadlock: "Deadlock",
+  ea_sports_fc: "EA Sports FC",
+  fc24: "EA Sports FC 24",
+  fc25: "EA Sports FC 25",
+  warcraft3: "Warcraft III",
+  starcraft2: "StarCraft II",
+  temperia: "Temperia",
+  brawl_stars: "Brawl Stars",
+  mobile_legends: "Mobile Legends",
+  clash_royale: "Clash Royale",
+  trackmania: "Trackmania",
+  quake: "Quake",
+  halo: "Halo",
+  cod: "Call of Duty",
+  warzone: "Warzone",
+  fortnite: "Fortnite",
+  hearthstone: "Hearthstone",
+  dbd: "Dead by Daylight",
+  wot: "World of Tanks",
+  brawlhalla: "Brawlhalla",
+  smite: "Smite",
+  tekken8: "Tekken 8",
+  sf6: "Street Fighter 6",
 };
 
 const REGION_NAMES: Record<string, string> = {
@@ -186,8 +215,9 @@ const ERROR_BACKOFF_MS = 5_000;
 const FINISHED_HOLD_MS = 180_000;
 
 const QUEUE_TEXT_RE =
-  /^(finding (a )?match|searching( for (a )?match)?|looking for (a )?match|queuing|in queue)\s*(\.{3}|…)?$/i;
-const MATCH_FOUND_RE = /^(match found|match ready|your match is ready)!?$/i;
+  /^(finding (a )?match|searching( for (a )?match)?|looking for (a )?match|queuing|in queue|recherche d['’]une partie|en file d['’]attente|buscando partida|en cola)\s*(\.{3}|…)?$/i;
+const MATCH_FOUND_RE =
+  /^(match found|match ready|your match is ready|partie trouvée|votre partie est prête|partida encontrada|tu partida está lista)!?$/i;
 const HAS_REGION_RE =
   /\b(north america|south america|europe|asia|southeast asia|oceania|middle east|africa|na|eu|sa|oce|sea|mena)\b/i;
 const QUEUE_REGION_RE =
@@ -293,7 +323,7 @@ async function getMatch(
   myId: string
 ): Promise<MatchInfo | undefined> {
   const match = await fetchApi<Record<string, any>>(
-    `/match/v2/match/${matchId}`,
+    `/match/v2/match/${encodeURIComponent(matchId)}`,
     10_000
   );
   const phase = MATCH_PHASES[match?.state ?? match?.status];
@@ -314,7 +344,7 @@ async function getMatch(
     game: typeof match?.game === "string" ? match.game : "cs2",
     phase,
     map: mapPick
-      ?.replace(/^(de|cs)_/, "")
+      ?.replace(/^(de|cs|cp|koth|pl|plr|ctf|ar|dz)_/i, "")
       .replace(/^./, (ch) => ch.toUpperCase()),
     score:
       myScore !== undefined && oppScore !== undefined
@@ -326,7 +356,7 @@ async function getMatch(
 
 async function getActiveMatchId(userId: string): Promise<string | undefined> {
   const grouped = await fetchApi<Record<string, Array<{ id?: string }>>>(
-    `/match/v1/matches/groupByState?userId=${userId}`,
+    `/match/v1/matches/groupByState?userId=${encodeURIComponent(userId)}`,
     10_000
   );
   for (const state of [
@@ -395,8 +425,37 @@ function getPageHeading(): string {
     const nodes = document.querySelectorAll(selector);
     for (const el of nodes) {
       if (!isVisibleNonNav(el)) continue;
+      if (
+        el.closest(
+          "[class*='hero' i], [class*='banner' i], [class*='marketing' i], [class*='landing' i], [class*='promo' i]"
+        )
+      ) {
+        continue;
+      }
       const text = cleanText(el.textContent, 56);
-      if (text && text.length >= 2 && !/^faceit$/i.test(text)) return text;
+      if (
+        text &&
+        text.length >= 2 &&
+        !/^(faceit|competitive .+ starts here|play .+ on faceit)$/i.test(text)
+      ) {
+        return text;
+      }
+    }
+  }
+  return "";
+}
+
+function getShopItemName(): string {
+  for (const selector of [
+    "[class*='NameAndTags__'] h1, [class*='NameAndTags__'] h2, [class*='NameAndTags__'] h3, [class*='NameAndTags__'] h4",
+    "[class*='ProductInfo__'] h1, [class*='ProductInfo__'] h2, [class*='ProductInfo__'] h3, [class*='ProductInfo__'] h4",
+    "[class*='ShopProductPage__'] h1, [class*='ShopProductPage__'] h2, [class*='ShopProductPage__'] h3, [class*='ShopProductPage__'] h4",
+  ]) {
+    const nodes = document.querySelectorAll(selector);
+    for (const el of nodes) {
+      if (!isVisibleNonNav(el)) continue;
+      const text = cleanText(el.textContent, 64);
+      if (text && text.length >= 2) return text;
     }
   }
   return "";
@@ -423,15 +482,20 @@ function detectQueueLabel(playerRegion: string): string {
     return bestMode;
   }
 
-  return playerRegion ? `${playerRegion} 5v5 Queue` : "";
+  return playerRegion ? `${playerRegion} Queue` : "";
 }
 
-function getGameSlugFromPath(): string {
+function getPathParts(): string[] {
   const parts = document.location.pathname
     .split("/")
     .filter(Boolean)
     .map(safeDecode);
-  if (parts[0] && /^[a-z]{2}(-[A-Z]{2})?$/.test(parts[0])) parts.shift();
+  if (parts[0] && /^[a-z]{2}(-[a-z]{2})?$/i.test(parts[0])) parts.shift();
+  return parts;
+}
+
+function getGameSlugFromPath(): string {
+  const parts = getPathParts();
   if (parts[0] && GAME_NAMES[parts[0].toLowerCase()]) {
     return parts[0].toLowerCase();
   }
@@ -443,12 +507,7 @@ function getPageSection(
   privacy: boolean,
   playerRegion: string
 ): SectionInfo {
-  const parts = document.location.pathname
-    .split("/")
-    .filter(Boolean)
-    .map(safeDecode);
-
-  if (parts[0] && /^[a-z]{2}(-[A-Z]{2})?$/.test(parts[0])) parts.shift();
+  const parts = getPathParts();
 
   let gameSlug = "";
   if (parts[0] && GAME_NAMES[parts[0].toLowerCase()]) {
@@ -461,8 +520,12 @@ function getPageSection(
   const sub2 = parts[2] || "";
   const sub3 = parts[3] || "";
 
-  const joinState = (...items: Array<string | undefined>): string | undefined =>
-    cleanText(items.filter(Boolean).join(" · "), 80) || undefined;
+  const joinState = (
+    ...items: Array<string | undefined>
+  ): string | undefined => {
+    const out = cleanText(items.filter(Boolean).join(" · "), 80);
+    return out.length >= 2 ? out : undefined;
+  };
 
   if (!section || section === "home" || section === "dashboard") {
     return {
@@ -485,10 +548,10 @@ function getPageSection(
         : joinState(
             gameLabel,
             playerRegion
-              ? `${playerRegion} 5v5 Queue`
+              ? `${playerRegion} Queue`
               : sub1
                 ? titleCase(sub1)
-                : "5v5 Queue"
+                : "Queue"
           ),
     };
   }
@@ -604,9 +667,19 @@ function getPageSection(
   }
 
   if (section === "shop" || section === "store") {
+    const lowerSub1 = sub1.toLowerCase();
+    if (lowerSub1 === "item" || lowerSub1 === "items") {
+      const itemName = getShopItemName();
+      return {
+        details: strings.browsingShop || strings.browsing,
+        state: itemName || gameLabel || undefined,
+      };
+    }
     return {
       details: strings.browsingShop || strings.browsing,
-      state: sub1 ? titleCase(sub1) : undefined,
+      state: sub1
+        ? GAME_NAMES[lowerSub1] || titleCase(sub1)
+        : gameLabel || undefined,
     };
   }
 
@@ -650,8 +723,9 @@ function getPageSection(
   }
 
   const heading = getPageHeading();
+  const isSentenceLike = heading.split(/\s+/).length > 5 || /[.!]$/.test(heading);
   const fallbackState =
-    heading ||
+    (!isSentenceLike && heading) ||
     titleCase(section) ||
     cleanText(
       document.title.replace(/\s*[-|•]\s*FACEIT(\.com)?.*$/i, ""),
@@ -743,7 +817,7 @@ presence.on("UpdateData", async (ctx) => {
   }
 
   if (match) {
-    const privacy = Boolean(ctx.settings.privacy);
+    const privacy = Boolean(ctx?.settings?.privacy);
     const state = privacy
       ? ""
       : [match.map, match.score].filter(Boolean).join(" · ");
@@ -765,14 +839,14 @@ presence.on("UpdateData", async (ctx) => {
     return;
   }
 
-  if (!ctx.settings.showBrowsing) {
+  if (ctx?.settings?.showBrowsing === false) {
     presence.clearActivity();
     return;
   }
 
   const section = getPageSection(
     strings,
-    Boolean(ctx.settings.privacy),
+    Boolean(ctx?.settings?.privacy),
     playerRegion
   );
   await presence.setActivity({
