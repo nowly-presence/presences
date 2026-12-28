@@ -76,12 +76,10 @@ presence.on("UpdateData", async () => {
     return
   }
 
-  if (new RegExp("^/characters(/.*)?$", "i").test(pathname)) {
-    const titre = readText("title")
-    const langue = textStepRemovePrefix(textStepRemovePrefix(textStepRemovePrefix(textStepRemoveSuffix(textStepRemovePrefix(titre, "Duolingo - "), " avec des leçons efficaces"), "Apprends l'"), "Apprends le "), "Apprends la ")
+  if (new RegExp("^/courses(/.*)?$", "i").test(pathname)) {
     const data: PresenceData = {
-      details: strings.sonsEtCaracteresDetails,
-      state: presence.formatString(strings.sonsEtCaracteresState, { langue: langue ?? "" }),
+      details: strings.choixDuCoursDetails,
+      state: strings.choixDuCoursState,
       largeImageKey: Assets.Logo,
       largeImageText: "Duolingo",
       type: PresenceType.Watching,
@@ -91,10 +89,23 @@ presence.on("UpdateData", async () => {
     return
   }
 
-  if (new RegExp("^/courses(/.*)?$", "i").test(pathname)) {
+  if (new RegExp("^/practice-hub/?$", "i").test(pathname) || new RegExp("^/characters/?$", "i").test(pathname) || new RegExp("^/alphabets/[^/]+/pronunciation/?$", "i").test(pathname)) {
     const data: PresenceData = {
-      details: strings.choixDuCoursDetails,
-      state: strings.choixDuCoursState,
+      details: strings.entrainementDetails,
+      state: strings.entrainementState,
+      largeImageKey: Assets.Logo,
+      largeImageText: "Duolingo",
+      type: PresenceType.Watching,
+    }
+    data.startTimestamp = pageStartedAt
+    await presence.setActivity(data)
+    return
+  }
+
+  if (new RegExp("^/guidebook/[^/]+/[^/]+/?$", "i").test(pathname)) {
+    const data: PresenceData = {
+      details: strings.guidesDetails,
+      state: strings.guidesState,
       largeImageKey: Assets.Logo,
       largeImageText: "Duolingo",
       type: PresenceType.Watching,

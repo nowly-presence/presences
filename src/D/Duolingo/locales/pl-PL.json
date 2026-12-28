@@ -5,10 +5,12 @@
   "testDUniteState": "Wykonuje test jednostkowy",
   "leconEtExercicesDetails": "Przegląd języka na Duolingo",
   "leconEtExercicesState": "{langue}",
-  "sonsEtCaracteresDetails": "Przeglądaj Duolingo",
-  "sonsEtCaracteresState": "Ucz się dźwięków w {langue}",
   "choixDuCoursDetails": "Przeglądaj Duolingo",
   "choixDuCoursState": "Wybierz nowy język do nauki",
+  "entrainementDetails": "Przeglądaj Duolingo",
+  "entrainementState": "Ćwicz rozumienie ustne",
+  "guidesDetails": "Przeglądaj Duolingo",
+  "guidesState": "Sprawdź przewodnik językowy",
   "classementDetails": "Przeglądaj Duolingo",
   "classementState": "Oglądaj ligę tygodnia",
   "quetesDetails": "Przeglądaj Duolingo",
@@ -16,11 +18,11 @@
   "boutiqueDetails": "Przeglądaj Duolingo",
   "boutiqueState": "Przeglądaj sklep: {gemmes} perełek",
   "profilDetails": "Przeglądaj Duolingo",
-  "profilState": "Odwiedź profil: {pseudo}",
+  "profilState": "Odwiedź profil {pseudo}",
   "succesDetails": "Przeglądaj Duolingo",
   "succesState": "Obejrzyj odsłony: {pseudo}",
   "abonnementsEtSousPagesDetails": "Przeglądaj Duolingo",
   "abonnementsEtSousPagesState": "Zobacz profil {pseudo}",
   "parametresDetails": "Przeglądaj Duolingo",
-  "parametresState": "W ustawieniach> {section}"
+  "parametresState": "W ustawieniach→ {section}"
 }

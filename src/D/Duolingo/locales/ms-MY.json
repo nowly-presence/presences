@@ -5,10 +5,12 @@
   "testDUniteState": "Melaksanakan ujian unit",
   "leconEtExercicesDetails": "Semak bahasa di Duolingo",
   "leconEtExercicesState": "{langue}",
-  "sonsEtCaracteresDetails": "Layari Duolingo",
-  "sonsEtCaracteresState": "Belajar bunyi dalam {langue}",
   "choixDuCoursDetails": "Layari Duolingo",
   "choixDuCoursState": "Pilih bahasa baru untuk dipelajari",
+  "entrainementDetails": "Layari Duolingo",
+  "entrainementState": "Berlatih pemahaman lisan",
+  "guidesDetails": "Layari Duolingo",
+  "guidesState": "Lihat panduan bahasa",
   "classementDetails": "Layari Duolingo",
   "classementState": "Tonton liga minggu ini",
   "quetesDetails": "Layari Duolingo",
@@ -16,11 +18,11 @@
   "boutiqueDetails": "Layari Duolingo",
   "boutiqueState": "Layari kedai: {gemmes} permata",
   "profilDetails": "Layari Duolingo",
-  "profilState": "Lawati profil: {pseudo}",
+  "profilState": "Lawati profil {pseudo}",
   "succesDetails": "Layari Duolingo",
   "succesState": "Tonton lagu-lagu hit: {pseudo}",
   "abonnementsEtSousPagesDetails": "Layari Duolingo",
   "abonnementsEtSousPagesState": "Lihat profil {pseudo}",
   "parametresDetails": "Layari Duolingo",
-  "parametresState": "Dalam tetapan> {section}"
+  "parametresState": "Dalam tetapan→ {section}"
 }
