@@ -1,4 +1,4 @@
-import type { PresenceSetting } from "@nowly/sdk";
+import type { PresenceSetting } from "@nowly/sdk"
 
 export default {
   privacy: {
@@ -17,7 +17,7 @@ export default {
   },
   showBrowsing: {
     type: "boolean",
-    default: true,
+    default: false,
     label: {
       "en-US": "Show browsing activity",
       "fr-FR": "Afficher la navigation",
@@ -29,4 +29,4 @@ export default {
       "es-ES": "Muestra FACEIT fuera de la cola y de las partidas.",
     },
   },
-} satisfies Record<string, PresenceSetting>;
+} satisfies Record<string, PresenceSetting>
