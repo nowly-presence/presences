@@ -115,8 +115,24 @@ jobs:
             git config user.name "Nolo[bot]"
             git config user.email "4160418+nowly-nolo[bot]@users.noreply.github.com"
             git add src
-            git commit -m "chore: credit @$PR_LOGIN as contributor"
-            git push origin HEAD:stable
+            git commit -m "chore: credit @$PR_LOGIN as contributor" || exit 1
+
+            pushed=0
+            for attempt in 1 2 3 4 5; do
+              if git push origin HEAD:stable; then
+                pushed=1
+                break
+              fi
+              echo "Push rejected (attempt $attempt), rebasing on origin/stable"
+              sleep 2
+              git fetch origin stable || exit 1
+              git rebase origin/stable || { git rebase --abort 2>/dev/null || true; exit 1; }
+            done
+
+            if [ "$pushed" != "1" ]; then
+              echo "Failed to push contributor credit to stable" >&2
+              exit 1
+            fi
           fi
 
       - name: Pin prepared source

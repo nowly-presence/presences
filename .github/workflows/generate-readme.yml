@@ -22,6 +22,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: stable
+          fetch-depth: 0
           token: ${{ steps.app-token.outputs.token }}
 
       - uses: actions/setup-node@v4
@@ -42,6 +43,30 @@ jobs:
           if git diff --cached --quiet; then
             echo "No changes to README"
           else
-            git commit -m "chore: update README table"
-            git push
+            git commit -m "chore: update README table" || exit 1
+
+            pushed=0
+            for attempt in 1 2 3 4 5; do
+              if git push; then
+                pushed=1
+                break
+              fi
+              echo "Push rejected (attempt $attempt), regenerating README on origin/stable"
+              sleep 2
+              git fetch origin stable || exit 1
+              git reset --hard origin/stable || exit 1
+              npx tsx scripts/generate-readme.ts || exit 1
+              git add README.md
+              if git diff --cached --quiet; then
+                echo "No changes to README"
+                pushed=1
+                break
+              fi
+              git commit -m "chore: update README table" || exit 1
+            done
+
+            if [ "$pushed" != "1" ]; then
+              echo "Failed to push README update to stable" >&2
+              exit 1
+            fi
           fi
