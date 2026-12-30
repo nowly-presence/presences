@@ -374,18 +374,33 @@ async function getActiveMatchId(userId: string): Promise<string | undefined> {
   return undefined
 }
 
+const QUEUE_STATE_SELECTOR = [
+  "[role='alert']",
+  "[role='status']",
+  "[role='dialog'] :is(h1, h2, h3, h4, p, span, div)",
+  "[data-testid*='queue' i]",
+  "[data-testid*='match' i]",
+  "[class*='queue' i] :is(button, span, div, p)",
+  "[class*='matchmaking' i] :is(button, span, div, p)",
+  "[class*='match' i][class*='found' i] :is(h1, h2, h3, h4, p, span, div)",
+  "button",
+  "h1",
+  "h2",
+  "h3",
+  "h4",
+].join(", ")
+
 function detectQueueState(): "matchFound" | "queuing" | undefined {
-  const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT)
+  const nodes = document.querySelectorAll(QUEUE_STATE_SELECTOR)
   let found: "queuing" | undefined
 
-  for (let node = walker.nextNode(); node; node = walker.nextNode()) {
-    const text = node.textContent?.trim()
+  for (const el of nodes) {
+    if (el.children.length > 1) continue
+    const text = el.textContent?.trim()
     if (!text || text.length > 40) continue
     const isMatchFound = MATCH_FOUND_RE.test(text)
     if (!isMatchFound && !QUEUE_TEXT_RE.test(text)) continue
-
-    const el = node.parentElement
-    if (!el?.getClientRects().length || el.closest("[class*='chat' i]")) {
+    if (!el.getClientRects().length || el.closest("[class*='chat' i]")) {
       continue
     }
     if (isMatchFound) return "matchFound"
