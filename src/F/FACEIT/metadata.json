@@ -40,5 +40,11 @@
       "Confirmación, veto y servidor",
       "Partida en curso con el mapa y el marcador"
     ]
-  }
+  },
+  "contributors": [
+    {
+      "name": "zzuluu",
+      "github": "zzuluu"
+    }
+  ]
 }
