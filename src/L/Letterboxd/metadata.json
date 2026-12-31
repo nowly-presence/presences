@@ -1,0 +1,117 @@
+{
+  "name": "Letterboxd",
+  "author": {
+    "name": "KiMi",
+    "discord": "558793081663782913"
+  },
+  "url": [
+    "letterboxd.com"
+  ],
+  "color": "#00e054",
+  "category": "other",
+  "description": {
+    "fr-FR": "Affiche sur Discord le film ou la page Letterboxd que vous consultez.",
+    "en-US": "Displays on Discord the movie or Letterboxd page you are viewing.",
+    "es-ES": "Se muestra en Discord la película o Letterboxd página que estás viendo.",
+    "de-DE": "Wird auf Discord dem Film oder Letterboxd Seite angezeigt, die Sie anschauen.",
+    "pt-BR": "Exibe na Discord do filme ou Letterboxd página que você está visualizando.",
+    "pl-PL": "Wyświetla się na Discord stronie filmu lub Letterboxd , którą oglądasz.",
+    "ja-JP": "表示している映画またはLetterboxdページDiscordに表示されます。",
+    "ko-KR": "보고 있는 영화나 Letterboxd 페이지에 Discord 표시합니다.",
+    "tr-TR": "Görüntülediğiniz film veya Letterboxd sayfasının Discord üzerinde görüntülenir.",
+    "ms-MY": "Dipaparkan pada Discord filem atau halaman Letterboxd yang anda tonton.",
+    "el-GR": "Εμφανίζεται στο Discord την ταινία ή τη σελίδα Letterboxd που προβάλλετε."
+  },
+  "longDescription": {
+    "fr-FR": "Partage sur Discord votre activité sur Letterboxd : le film que vous consultez, ainsi que les pages de journal, de listes ou de critiques lorsque c’est pertinent.",
+    "en-US": "Share your activity on Discord Letterboxd : the movie you are viewing, as well as newspaper pages, lists, or reviews when relevant.",
+    "es-ES": "Comparte tu actividad en Discord Letterboxd : la película que estás viendo, así como páginas de periódicos, listas o críticas cuando sea relevante.",
+    "de-DE": "Teilen Sie Ihre Aktivitäten auf Discord Letterboxd : dem Film, den Sie sehen, sowie Zeitungsseiten, Listen oder Rezensionen, sofern relevant.",
+    "pt-BR": "Compartilhe sua atividade no Discord Letterboxd : o filme que você está assistindo, assim como páginas de jornal, listas ou resenhas quando relevantes.",
+    "pl-PL": "Udostępnij swoją aktywność na Discord Letterboxd : filmie, który oglądasz, a także na stronach gazet, listach czy recenzjach, jeśli są to istotne.",
+    "ja-JP": "Discord Letterboxdでの活動を共有してください:視聴中の映画のほか、必要に応じて新聞のページ、リスト、レビューなどもご覧ください。",
+    "ko-KR": "Discord Letterboxd에서 활동 내용을 공유하세요: 보고 있는 영화뿐 아니라, 관련 있을 경우 신문 페이지, 목록, 리뷰 등도 공유하세요.",
+    "tr-TR": "Etkinliğinizi Discord Letterboxd paylaşın: izlediğiniz film, ayrıca gazete sayfaları, listeler veya incelemeler varsa paylaşın.",
+    "ms-MY": "Kongsi aktiviti anda di Discord Letterboxd : filem yang anda tonton, serta halaman surat khabar, senarai, atau ulasan apabila relevan.",
+    "el-GR": "Μοιραστείτε τη δραστηριότητά σας στο Discord Letterboxd : την ταινία που παρακολουθείτε, καθώς και σελίδες εφημερίδων, λίστες ή κριτικές όταν είναι σχετικό."
+  },
+  "features": {
+    "fr-FR": [
+      "Affiche le film dont vous consultez la fiche.",
+      "Indique si vous parcourez votre journal Letterboxd.",
+      "Affiche les listes de films que vous consultez.",
+      "Montre les critiques Letterboxd que vous parcourez.",
+      "Affiche votre activité Letterboxd directement sur votre profil Discord."
+    ],
+    "en-US": [
+      "Displays the movie whose page you are viewing.",
+      "Indicates whether you are browsing your Letterboxdlog.",
+      "Displays the lists of movies you are viewing.",
+      "Shows the reviews Letterboxd you browse.",
+      "Displays your Letterboxd activity directly on your Discordprofile."
+    ],
+    "es-ES": [
+      "Muestra la película cuya página estás viendo.",
+      "Indica si estás navegando por tu registro de Letterboxd.",
+      "Muestra las listas de películas que estás viendo.",
+      "Muestra las reseñas Letterboxd navegas.",
+      "Muestra tu actividad Letterboxd directamente en tu perfil Discord."
+    ],
+    "de-DE": [
+      "Zeigt den Film an, auf dessen Seite Sie sich ansehen.",
+      "Zeigt an, ob Sie Ihr Letterboxd-Protokoll durchsuchen.",
+      "Zeigt die Listen der Filme an, die Sie gerade ansehen.",
+      "Zeigt die Bewertungen an, Letterboxd du stöberst.",
+      "Zeigt Ihre Letterboxd Aktivität direkt in Ihrem Discord-Profil an."
+    ],
+    "pt-BR": [
+      "Exibe o filme cuja página você está visualizando.",
+      "Indica se você está navegando pelo seu registro de Letterboxd.",
+      "Exibe as listas de filmes que você está assistindo.",
+      "Mostra as avaliações Letterboxd você navega.",
+      "Exibe sua atividade Letterboxd diretamente no seu perfil Discord."
+    ],
+    "pl-PL": [
+      "Wyświetla film, którego stronę oglądasz.",
+      "Wskazuje, czy przeglądasz swój dziennik Letterboxd.",
+      "Wyświetla listy filmów, które oglądasz.",
+      "Pokazuje opinie Letterboxd które przeglądasz.",
+      "Wyświetla Twoją aktywność Letterboxd bezpośrednio na Twoim profilu Discord."
+    ],
+    "ja-JP": [
+      "閲覧中のページを対象としたムービーを表示します。",
+      "Letterboxdログを閲覧しているかどうかを示します。",
+      "視聴中の映画の一覧を表示します。",
+      "閲覧 Letterboxd レビューを表示します。",
+      "LetterboxdアクティビティをDiscordプロフィールに直接表示します。"
+    ],
+    "ko-KR": [
+      "현재 보고 있는 페이지의 동영상을 표시합니다.",
+      "Letterboxd로그를 탐색하고 있는지 여부를 나타냅니다.",
+      "현재 보고 있는 영화 목록을 표시합니다.",
+      "사용자가 탐색할 Letterboxd 리뷰를 보여줍니다.",
+      "Discord프로필에 Letterboxd 활동을 직접 표시합니다."
+    ],
+    "tr-TR": [
+      "Sayfasını görüntülediğiniz filmi gösterir.",
+      "Letterboxdgünlüğünüze göz atıp gezmediğinizi belirtir.",
+      "İzlediğiniz film listelerini gösterir.",
+      "Gezdiğiniz Letterboxd incelemeleri gösterir.",
+      "Letterboxd etkinliğinizi doğrudan Discordprofilinizde gösterir."
+    ],
+    "ms-MY": [
+      "Memaparkan filem yang halaman mana anda sedang tonton.",
+      "Menunjukkan sama ada anda sedang melayari log Letterboxdanda.",
+      "Memaparkan senarai filem yang anda tonton.",
+      "Memaparkan ulasan Letterboxd anda layari.",
+      "Memaparkan aktiviti Letterboxd anda secara langsung pada profil Discordanda."
+    ],
+    "el-GR": [
+      "Εμφανίζει την ταινία της οποίας τη σελίδα προβάλλετε.",
+      "Δείχνει αν περιηγείστε στο Letterboxdαρχείο καταγραφής σας.",
+      "Εμφανίζει τις λίστες των ταινιών που παρακολουθείτε.",
+      "Εμφανίζει τις κριτικές Letterboxd περιηγείστε.",
+      "Εμφανίζει τη Letterboxd δραστηριότητά σας απευθείας στο προφίλ Discordσας."
+    ]
+  }
+}
