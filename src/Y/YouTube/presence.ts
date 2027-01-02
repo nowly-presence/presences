@@ -28,7 +28,7 @@ presence.on("UpdateData", async (ctx) => {
       return
     }
 
-    const title = findTitle()
+    const title = findTitle(pathname)
     const uploader = findUploader(videoId)
     const isLive = isLiveStream(video)
     const liveStart = isLive ? getLiveStartTimestamp(videoId, isPlaying) : undefined

@@ -2,12 +2,25 @@ import { cleanUploader, cleanTitle } from "./text"
 import { $, text } from "./dom"
 import { findUploaderFromData, findUploaderFromMeta } from "./youtube-data"
 
-export const findTitle = (): string =>
-  $("yt-shorts-video-title-view-model .ytAttributedStringHost")?.textContent?.trim()
-  || $("h1 yt-formatted-string")?.textContent?.trim()
-  || $("h1 .ytAttributedStringHost")?.textContent?.trim()
-  || $("h1")?.textContent?.trim()
-  || document.title.replace(" - YouTube", "")
+const ERROR_TITLE = /^(?:this video (?:isn't|is not|is) available\.?|video unavailable\.?|youtube)$/i
+
+const cleanWatchTitle = (value: string | undefined): string | undefined => {
+  const cleaned = value?.replace(/\s+/g, " ").trim()
+  return cleaned && !ERROR_TITLE.test(cleaned) ? cleaned : undefined
+}
+
+export const findTitle = (pathname = location.pathname): string =>
+  cleanWatchTitle(
+    pathname.startsWith("/shorts/")
+      ? $("yt-shorts-video-title-view-model .ytAttributedStringHost")?.textContent?.trim()
+      : undefined
+  )
+  || cleanWatchTitle($("h1.ytd-watch-metadata yt-formatted-string")?.textContent?.trim())
+  || cleanWatchTitle($("h1 yt-formatted-string")?.textContent?.trim())
+  || cleanWatchTitle($("h1 .ytAttributedStringHost")?.textContent?.trim())
+  || cleanWatchTitle($("ytd-watch-metadata h1")?.textContent?.trim())
+  || cleanWatchTitle($<HTMLMetaElement>('meta[property="og:title"]')?.content)
+  || cleanWatchTitle(document.title.replace(/ - YouTube$/, ""))
   || "YouTube"
 
 export const findUploader = (videoId?: string): string | undefined =>
