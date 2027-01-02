@@ -1,0 +1,44 @@
+{
+  "name": "Facebook",
+  "author": {
+    "name": "Leo",
+    "github": "leotawee"
+  },
+  "url": [
+    "facebook.com",
+    "www.facebook.com"
+  ],
+  "regExp": "^https?://(www\\.)?facebook\\.com/",
+  "color": "#0866FF",
+  "category": "social",
+  "description": {
+    "en-US": "Show what you're viewing on Facebook.",
+    "fr-FR": "Affichez ce que vous consultez sur Facebook.",
+    "es-ES": "Muestra lo que estás viendo en Facebook."
+  },
+  "longDescription": {
+    "en-US": "Facebook is a social network. This presence shows the videos, reels, posts, photos, groups, and profiles you open. Messages stay generic, and privacy mode, on by default, hides names, titles, and links.",
+    "fr-FR": "Facebook est un réseau social. Cette présence affiche les vidéos, reels, publications, photos, groupes et profils que vous ouvrez. Les messages restent génériques, et le mode privé, activé par défaut, masque les noms, les titres et les liens.",
+    "es-ES": "Facebook es una red social. Esta presencia muestra los vídeos, reels, publicaciones, fotos, grupos y perfiles que abres. Los mensajes se quedan genéricos y el modo privado, activado por defecto, oculta nombres, títulos y enlaces."
+  },
+  "features": {
+    "en-US": [
+      "Detects videos, reels, posts, photos, and profiles",
+      "Messages stay generic",
+      "Privacy mode on by default",
+      "Browsing activity you can turn off"
+    ],
+    "fr-FR": [
+      "Détecte vidéos, reels, publications, photos et profils",
+      "Les messages restent génériques",
+      "Mode privé activé par défaut",
+      "Activité de navigation désactivable"
+    ],
+    "es-ES": [
+      "Detecta vídeos, reels, publicaciones, fotos y perfiles",
+      "Los mensajes se quedan genéricos",
+      "Modo privado activado por defecto",
+      "Actividad de navegación desactivable"
+    ]
+  }
+}
